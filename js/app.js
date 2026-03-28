@@ -11,6 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentView = localStorage.getItem('labelcheck-view') || 'list';
     const mainContainer = document.getElementById('main-container');
     mainContainer.className = currentView === 'list' ? 'list-view' : 'grid-view';
+    
+    // Ensure searchList has standard grid container wrapper
+    const searchListEl = document.getElementById('brand-list-search');
+    if (searchListEl) searchListEl.classList.add('brand-list-container');
 
     document.getElementById('theme-toggle').addEventListener('click', () => {
         currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
@@ -53,13 +57,24 @@ document.addEventListener('DOMContentLoaded', () => {
         historyRow: document.getElementById('search-history'),
         resultsCount: document.getElementById('results-count'),
         searchList: document.getElementById('brand-list-search'),
+        gradeChips: document.querySelectorAll('.grade-chip'),
         gradeList: document.getElementById('brand-list-grade'),
         companyList: document.getElementById('brand-list-company'),
         navBtns: document.querySelectorAll('.nav-btn'),
         views: document.querySelectorAll('.view-section'),
-        gradeChips: document.querySelectorAll('.grade-chip'),
-        btnTop: document.getElementById('btn-top')
+        btnTop: document.getElementById('btn-top'),
+        viewTierChart: document.getElementById('view-tierchart'),
+        btnTierChart: document.getElementById('btn-tier-chart'),
+        btnBackTier: document.getElementById('btn-back-tier'),
+        btnPrintTier: document.getElementById('btn-print-tier'),
+        tierChartContent: document.getElementById('tier-chart-content'),
+        backdrop: document.getElementById('backdrop'),
+        bottomSheet: document.getElementById('bottom-sheet'),
+        sheetContent: document.getElementById('bottom-sheet-content'),
+        btnCloseSheet: document.getElementById('btn-close-sheet'),
+        dragHandle: document.querySelector('.sheet-drag-handle')
     };
+    if (elements.searchList) elements.searchList.classList.add('brand-list-container');
 
     const gradeColors = { S: 'var(--grade-s)', A: 'var(--grade-a)', B: 'var(--grade-b)', C: 'var(--grade-c)', D: 'var(--grade-d)' };
     const COMPANIES = ['삼성물산 패션부문', '한섬', 'LF', '신세계인터내셔날', '코오롱FnC', 'F&F', '이랜드', '세정', '대현'];
@@ -78,12 +93,38 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 4. Component Builders
-    function getDetailsHTML(b) {
+    // 3.5 Tier Chart Navigation
+    elements.btnTierChart.addEventListener('click', () => {
+        elements.navBtns.forEach(b => b.classList.remove('active'));
+        elements.views.forEach(v => v.classList.remove('active'));
+        elements.viewTierChart.classList.add('active');
+        document.getElementById('tier-date').textContent = new Date().toLocaleDateString('ko-KR');
+        renderTierChart();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    elements.btnBackTier.addEventListener('click', () => {
+        elements.navBtns[0].click(); // Return to search
+    });
+    elements.btnPrintTier.addEventListener('click', () => {
+        window.print();
+    });
+
+    // 4. Bottom Sheet Implementation
+    function openBottomSheet(b) {
         const subs = b.sub_lines || [];
         const riskText = b.risk_materials && b.risk_materials.length ? b.risk_materials.join(', ') : '해당없음';
-        return `
-            <div class="brand-details">
+        
+        elements.sheetContent.innerHTML = `
+            <div class="sheet-header">
+                <div class="sheet-logo"><img src="${b.logo_url}" onerror="this.src='${b.logo_svg}'" alt="${b.name_en}"></div>
+                <div class="sheet-title-info">
+                    <div class="en">${b.name_en}</div>
+                    <div class="ko">${b.name_ko}</div>
+                </div>
+                <div class="sheet-grade-badge" style="background:${gradeColors[b.grade]}">${b.grade}</div>
+            </div>
+            <div class="sheet-divider"></div>
+            <div class="brand-details" style="display:block; padding:0; border:none;">
                 <div class="detail-row"><span class="detail-label">라인업 / 라벨 / 타겟</span><span class="detail-value">${subs.join(', ') || '-'}</span></div>
                 <div class="detail-row"><span class="detail-label">소속 기업</span><span class="detail-value">${b.parent_company}</span></div>
                 <div class="detail-row"><span class="detail-label">주의소재</span><span class="detail-value" style="color:var(--grade-s)">${riskText}</span></div>
@@ -98,8 +139,31 @@ document.addEventListener('DOMContentLoaded', () => {
                 </a>
             </div>
         `;
+        lucide.createIcons();
+        
+        elements.backdrop.classList.add('open');
+        elements.bottomSheet.classList.add('open');
+        document.body.style.overflow = 'hidden';
     }
 
+    function closeBottomSheet() {
+        elements.backdrop.classList.remove('open');
+        elements.bottomSheet.classList.remove('open');
+        document.body.style.overflow = '';
+    }
+
+    elements.backdrop.addEventListener('click', closeBottomSheet);
+    elements.btnCloseSheet.addEventListener('click', closeBottomSheet);
+    if(elements.dragHandle) {
+        let startY;
+        elements.dragHandle.addEventListener('touchstart', e => startY = e.touches[0].clientY);
+        elements.dragHandle.addEventListener('touchmove', e => {
+            if (e.touches[0].clientY - startY > 50) closeBottomSheet();
+        });
+    }
+
+    // Replace getDetailsHTML with new controller flow
+    // getDetailsHTML is removed
     function renderCardHTML(b) {
         const subs = b.sub_lines || [];
         const visibleSub = subs.slice(0, 3).map(str => `<span class="sub-chip">${str}</span>`).join('');
@@ -126,6 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
                 
                 <div class="grade-badge-card" style="background:${gradeColors[b.grade]}">${b.grade}</div>
+                <div class="card-interact-icon"><i data-lucide="chevron-right" width="14" height="14"></i> 상세</div>
             </div>
         </article>
         `;
@@ -134,40 +199,8 @@ document.addEventListener('DOMContentLoaded', () => {
     function bindCardEvents(container) {
         container.querySelectorAll('.brand-card').forEach(card => {
             card.addEventListener('click', () => {
-                const parent = card.closest('.brand-item');
-                const wasExpanded = parent.classList.contains('expanded');
-                
-                // Clean up any previously expanded items
-                const accList = parent.closest('.brand-list-container');
-                if (accList) {
-                    accList.querySelectorAll('.brand-item.expanded').forEach(item => {
-                        item.classList.remove('expanded');
-                        const cardEl = item.querySelector('.brand-card');
-                        if (cardEl) {
-                            cardEl.style.height = "";
-                            cardEl.classList.remove('expanded');
-                        }
-                        const det = item.querySelector('.brand-details');
-                        if (det) det.remove();
-                    });
-                }
-                
-                if (!wasExpanded) {
-                    parent.classList.add('expanded');
-                    card.style.height = "auto";
-                    card.classList.add('expanded');
-                    const b = BRANDS.find(x => x.id === parent.getAttribute('data-bid'));
-                    if (b) {
-                        parent.insertAdjacentHTML('beforeend', getDetailsHTML(b));
-                        lucide.createIcons();
-                    }
-                } else {
-                    parent.classList.remove('expanded');
-                    card.style.height = "";
-                    card.classList.remove('expanded');
-                    const det = parent.querySelector('.brand-details');
-                    if (det) det.remove();
-                }
+                const b = BRANDS.find(x => x.id === card.closest('.brand-item').getAttribute('data-bid'));
+                if (b) openBottomSheet(b);
             });
         });
         lucide.createIcons();
@@ -251,7 +284,7 @@ document.addEventListener('DOMContentLoaded', () => {
             list = SearchEngine.sortAlphabetical(list);
             html += `
             <div class="acc-section expanded">
-                <div class="acc-header">
+                <div class="acc-header" data-grade="${g}">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span class="grade-badge-card" style="position:static; background:${gradeColors[g]}">${g}</span>
                         <span>${list.length}</span>
@@ -276,7 +309,7 @@ document.addEventListener('DOMContentLoaded', () => {
             let totalS = list.filter(b=>b.grade==='S').length;
             html += `
             <div class="acc-section">
-                <div class="acc-header">
+                <div class="acc-header bg-comp">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span>${comp}</span>
                         <span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${list.length})</span>
@@ -297,7 +330,7 @@ document.addEventListener('DOMContentLoaded', () => {
             others = SearchEngine.sortDefault(others);
             html += `
             <div class="acc-section">
-                <div class="acc-header">
+                <div class="acc-header bg-comp">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span>기타 독립브랜드</span><span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${others.length})</span>
                     </div>
@@ -319,9 +352,50 @@ document.addEventListener('DOMContentLoaded', () => {
                 const sec = hdr.closest('.acc-section');
                 sec.classList.toggle('expanded');
                 const icon = hdr.querySelector('.acc-icon');
-                icon.style.transform = sec.classList.contains('expanded') ? 'rotate(180deg)' : 'rotate(0deg)';
+                if (icon) icon.style.transform = sec.classList.contains('expanded') ? 'rotate(180deg)' : 'rotate(0deg)';
+                const btnBox = window.getComputedStyle(hdr).backgroundColor;
+                setTimeout(() => { hdr.style.backgroundColor = ""; }, 150); // visual active ping handling
             });
         });
+    }
+
+    // 8. Tier Chart Builder
+    function buildPyramidHTML(list) {
+        let html = '';
+        GRADES.forEach(g => {
+            const tierBrands = list.filter(b => b.grade === g);
+            if (tierBrands.length === 0) return;
+            let bgColor = gradeColors[g];
+            if(document.body.getAttribute('data-theme')==='dark'){
+                if(g==='C') bgColor="#533483"; 
+                if(g==='B') bgColor="#0f3460";
+            }
+            html += `
+            <div class="tier-row" data-t="${g}">
+                <div class="tier-header-bar" style="background:${bgColor}"><span>Tier ${g}</span><span>${tierBrands.length}</span></div>
+                <div class="tier-items">
+                    ${tierBrands.map(b => `<div class="tier-brand-tile"><div class="img-wrap"><img src="${b.logo_url}" onerror="this.src='${b.logo_svg}'"></div><span>${b.name_en}</span></div>`).join('')}
+                </div>
+            </div>`;
+        });
+        return html;
+    }
+
+    function renderTierChart() {
+        if (elements.tierChartContent.children.length === 0) {
+            let overallHTML = `<div class="overall-pyramid" style="margin-bottom:32px;">${buildPyramidHTML(BRANDS)}</div>`;
+            COMPANIES.forEach(comp => {
+                let list = BRANDS.filter(b => b.parent_company === comp);
+                if (list.length) {
+                    overallHTML += `
+                    <div style="margin-top:24px;">
+                        <h3 style="margin-bottom:12px; font-size:16px; font-weight:700; color:var(--text);border-bottom:2px solid var(--border);padding-bottom:8px;">${comp}</h3>
+                        ${buildPyramidHTML(list)}
+                    </div>`;
+                }
+            });
+            elements.tierChartContent.innerHTML = overallHTML;
+        }
     }
 
     // Init Logic

@@ -24,16 +24,19 @@
 
     <header id="main-header">
         <div class="header-top">
-            <div class="logo-area">
+            <a href="/" style="text-decoration:none; color:inherit;" class="logo-area">
                 <i data-lucide="check-square" class="logo-icon" style="color:var(--grade-s)"></i>
                 <div>
                     <h1>LabelCheck</h1>
                 </div>
+            </a>
+            <div style="display:flex; align-items:center; gap:8px;">
+                <button id="btn-tier-chart" style="background:transparent; border:none; font-size:15px; font-weight:700; cursor:pointer; color:var(--text); padding:8px;">📊 티어표</button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="moon" class="dark-icon"></i>
+                    <i data-lucide="sun" class="light-icon"></i>
+                </button>
             </div>
-            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
-                <i data-lucide="moon" class="dark-icon"></i>
-                <i data-lucide="sun" class="light-icon"></i>
-            </button>
         </div>
     </header>
 
@@ -101,7 +104,31 @@
                 <!-- Injected via JS -->
             </div>
         </section>
+
+        <!-- View 4: Tier Chart -->
+        <section id="view-tierchart" class="view-section">
+            <div class="count-header" style="border-bottom:0; justify-content:space-between;">
+                <button id="btn-back-tier" style="background:transparent; border:none; font-size:15px; font-weight:700; color:var(--text-sec); cursor:pointer;"><i data-lucide="arrow-left" style="width:18px;height:18px;vertical-align:-4px;"></i> 돌아가기</button>
+                <button id="btn-print-tier" style="background:var(--surface); border:1px solid var(--border); border-radius:8px; font-size:14px; font-weight:700; color:var(--text); cursor:pointer; padding:6px 16px;">🖨 인쇄</button>
+            </div>
+            <div style="text-align:center; padding: 16px 0 24px;">
+                <h2 style="font-size:22px; font-weight:800; letter-spacing:-0.5px;">LabelCheck 프리미엄 의류 등급 티어표</h2>
+                <p style="color:var(--text-sec); font-size:13px; margin-top:8px;">Generated: <span id="tier-date"></span></p>
+            </div>
+            
+            <div id="tier-chart-content">
+                <!-- JS renders pyramids here -->
+            </div>
+        </section>
     </main>
+
+    <!-- Bottom Sheet Modal overlay -->
+    <div id="backdrop" class="modal-backdrop"></div>
+    <div id="bottom-sheet" class="bottom-sheet">
+        <div class="sheet-drag-handle"></div>
+        <button id="btn-close-sheet" class="sheet-close-btn" aria-label="닫기"><i data-lucide="x" style="width:18px;height:18px;vertical-align:-3px"></i> 닫기</button>
+        <div id="bottom-sheet-content" class="sheet-content"></div>
+    </div>
 
     <!-- Bottom Nav Fixed -->
     <nav class="bottom-nav">

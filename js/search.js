@@ -33,7 +33,11 @@ const SearchEngine = {
 
     // Used exclusively within the "By Grade" explicitly split groups
     sortAlphabetical: (brands) => {
-        return [...brands].sort((a, b) => a.name_ko.localeCompare(b.name_ko));
+        return [...brands].sort((a, b) => {
+            const na = a.name_ko || a.name_en || "";
+            const nb = b.name_ko || b.name_en || "";
+            return na.localeCompare(nb);
+        });
     }
 };
 

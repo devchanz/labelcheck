@@ -157,13 +157,52 @@ main { max-width: 1200px; margin: 0 auto; }
     image-rendering: -webkit-optimize-contrast;
 }
 
-/* Expanded Details (Same for Both Views) */
-.brand-details {
-    display: none; padding: 0 16px 16px 16px;
-    border-top: 1px solid var(--border); background: var(--surface);
-    text-align: left;
+/* =========================================
+   BOTTOM SHEET MODAL
+   ========================================= */
+.modal-backdrop {
+    position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5); z-index: 2000;
+    opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
 }
-.brand-item.expanded .brand-details { display: block; animation: fadeIn 0.3s ease; }
+[data-theme="dark"] .modal-backdrop { background: rgba(0,0,0,0.7); }
+.modal-backdrop.open { opacity: 1; pointer-events: auto; }
+
+.bottom-sheet {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    margin: 0 auto; max-width: 480px; width: 100%;
+    background: var(--surface); border-top-left-radius: 20px; border-top-right-radius: 20px;
+    z-index: 2001; transform: translateY(100%); transition: transform 0.3s cubic-bezier(0.1, 0.82, 0.25, 1);
+    display: flex; flex-direction: column; max-height: 70vh;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+    pointer-events: none;
+}
+.bottom-sheet.open { transform: translateY(0); pointer-events: auto; }
+
+.sheet-drag-handle {
+    width: 40px; height: 4px; background: var(--text-sec); opacity: 0.4;
+    border-radius: 2px; margin: 12px auto 8px; flex-shrink: 0;
+}
+.sheet-close-btn {
+    position: absolute; top: 12px; right: 12px;
+    background: transparent; border: none; font-size: 15px; font-weight: 700; color: var(--text-sec);
+    width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; gap: 4px;
+    cursor: pointer; z-index: 10;
+}
+.sheet-content {
+    padding: 0 20px 24px 20px; overflow-y: auto; text-align: left;
+}
+
+.sheet-header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; margin-top: 8px; }
+.sheet-logo { width: 64px; height: 64px; border-radius: 8px; background: #fff; padding: 6px; border: 1px solid var(--border); display:flex; align-items:center; justify-content:center; flex-shrink: 0;}
+.sheet-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.sheet-title-info { flex-grow: 1; }
+.sheet-title-info .en { font-size: 18px; font-weight: 800; color: var(--text); margin-bottom: 2px; }
+.sheet-title-info .ko { font-size: 14px; color: var(--text-sec); font-weight: 500; }
+.sheet-grade-badge { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; color: #fff; margin-left: auto; flex-shrink: 0;}
+
+.sheet-divider { height: 1px; background: var(--border); margin: 0 0 16px 0; }
+[data-theme="dark"] .sheet-divider { background: #333; }
 
 .detail-row { display: flex; flex-direction: column; margin-top: 12px; font-size: 14px; }
 .detail-label { font-weight: 800; color: var(--text); font-size: 12px; margin-bottom:4px; opacity:0.8; }
@@ -171,9 +210,9 @@ main { max-width: 1200px; margin: 0 auto; }
 .wash-wrap { padding: 4px 8px; border-radius: 4px; font-size: 13px; font-weight: 700; display: inline-flex; align-items:center; gap: 4px; align-self: flex-start;}
 
 .shop-link-btn {
-    display: block; width: 100%; height: 44px; line-height: 44px; text-align: center;
-    border-radius: 8px; color: #fff !important; font-size: 14px; font-weight: 700; text-decoration: none;
-    margin-top: 16px; transition: opacity 0.2s;
+    display: block; width: 100%; height: 48px; line-height: 48px; text-align: center;
+    border-radius: 8px; color: #fff !important; font-size: 15px; font-weight: 700; text-decoration: none;
+    margin-top: 24px; transition: opacity 0.2s;
 }
 .shop-link-btn:active { opacity: 0.8; }
 
@@ -190,6 +229,14 @@ main { max-width: 1200px; margin: 0 auto; }
 .list-view .brand-card {
     height: 120px; display: flex; flex-direction: row; align-items: center;
     padding: 12px 16px; cursor: pointer; position: relative; overflow: hidden;
+    transition: box-shadow 0.2s, background-color 0.15s;
+}
+.brand-card:hover, .brand-card:focus { box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.brand-card:active { background-color: var(--hover-bg); }
+
+.card-interact-icon {
+    position: absolute; bottom: 12px; right: 16px; color: var(--text-sec);
+    display: flex; align-items: center; gap: 2px; font-size: 11px; font-weight: 600;
 }
 .list-view .logo-container {
     width: 48px; height: 48px; flex-shrink: 0;
@@ -231,7 +278,11 @@ main { max-width: 1200px; margin: 0 auto; }
 
 .grid-view .brand-card {
     display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-    height: 160px; padding: 16px 8px; cursor: pointer; position: relative; overflow: hidden;
+    height: 140px; padding: 16px 8px; cursor: pointer; position: relative; overflow: hidden;
+    transition: box-shadow 0.2s, background-color 0.15s;
+}
+.grid-view .card-interact-icon {
+    bottom: 8px; right: 8px;
 }
 .grid-view .logo-container {
     width: 56px; height: 56px; flex-shrink: 0;
@@ -247,39 +298,17 @@ main { max-width: 1200px; margin: 0 auto; }
     margin-bottom: 2px;
 }
 .grid-view .card-name-ko {
-    font-size: 11px; color: var(--text-sec); font-weight: 500;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%;
+    display: none !important;
 }
 .grid-view .card-sublines { display: none; }
 .grid-view .grade-badge-card {
-    margin-top: 8px; padding: 2px 10px; border-radius: 12px;
+    position: absolute; right: 8px; top: 8px;
+    width: 24px; height: 24px; border-radius: 50%;
     font-size: 11px; font-weight: 800; color: #fff; font-family: 'Inter', sans-serif;
-    display: inline-flex; align-items: center; justify-content: center;
+    display: flex; align-items: center; justify-content: center;
 }
 
-/* Grid View Expansion Overrides */
-/* When a grid item expands, it must span the full row width visually or physically */
-.brand-card.expanded {
-    height: auto;
-    overflow: visible;
-}
-
-.grid-view .brand-item.expanded {
-    grid-column: 1 / -1; /* Spans all columns perfectly in CSS Grid! */
-}
-/* Optional: Revert internals of expanded card to pseudo-list layout so it doesn't look stretched, but prompt says "Expanded panel spans full width of grid row" */
-.grid-view .brand-item.expanded .brand-card {
-    height: 120px; flex-direction: row; align-items: center; text-align: left;
-    padding: 12px 16px;
-}
-.grid-view .brand-item.expanded .logo-container { width: 48px; height: 48px; margin-bottom: 0; }
-.grid-view .brand-item.expanded .card-text-block { align-items: flex-start; margin-left: 12px; }
-.grid-view .brand-item.expanded .card-name-en { font-size: 15px; }
-.grid-view .brand-item.expanded .card-name-ko { font-size: 12px; }
-.grid-view .brand-item.expanded .grade-badge-card { 
-    position: absolute; right: 16px; top: 16px; margin-top: 0;
-    width: 28px; height: 28px; border-radius: 50%; padding: 0;
-}
+/* Removing inline Grid Expansion styles entirely since UX moved to bottom-sheet */
 
 
 /* Empty States */
@@ -294,12 +323,58 @@ main { max-width: 1200px; margin: 0 auto; }
 .acc-header {
     display: flex; justify-content: space-between; align-items: center;
     padding: 16px; background: var(--surface); border: 1px solid var(--border);
+    border-left: 4px solid var(--border);
     border-radius: var(--radius-md); font-size: 16px; font-weight: 700; cursor: pointer;
-    margin-bottom: 8px; min-height: 56px;
+    margin-bottom: 8px; min-height: 56px; transition: background-color 0.2s;
 }
+.acc-header:active { background-color: var(--hover-bg); }
+.acc-header[data-grade="S"] { border-left-color: var(--grade-s); }
+.acc-header[data-grade="A"] { border-left-color: var(--grade-a); }
+.acc-header[data-grade="B"] { border-left-color: var(--grade-b); }
+.acc-header[data-grade="C"] { border-left-color: var(--grade-c); }
+.acc-header[data-grade="D"] { border-left-color: var(--grade-d); }
+.acc-header.bg-comp { border-left-color: var(--text-sec); }
+
 .acc-content { display: none; padding-bottom: 16px; }
-.acc-section.expanded .acc-content { display: block; }
-.acc-section.expanded .acc-header { border-bottom-left-radius: 0; border-bottom-right-radius: 0; margin-bottom:0; border-bottom: none;}
+.acc-section.expanded .acc-content { display: block; animation: fadeIn 0.3s ease; }
+.acc-section.expanded .acc-header { border-bottom-left-radius: 0; border-bottom-right-radius: 0; margin-bottom:0; border-bottom: none; background-color: var(--hover-bg);}
+
+/* =========================================
+   TIER CHART STYLES (Print Optimized)
+   ========================================= */
+.tier-row { display: flex; flex-direction: column; align-items: center; margin-bottom: 16px; width: 100%; }
+.tier-header-bar {
+    width: 100%; padding: 6px 12px; color: #fff; font-weight: 800; font-size: 14px;
+    display: flex; justify-content: space-between; border-radius: 4px; margin-bottom: 12px;
+}
+.tier-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; width: 100%;}
+.tier-brand-tile { display: flex; flex-direction: column; align-items: center; width: 44px; }
+.tier-brand-tile .img-wrap {
+    width: 32px; height: 32px; background: #fff; border: 1px solid var(--border); border-radius: 4px;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 4px; padding: 2px;
+}
+.tier-brand-tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.tier-brand-tile span {
+    font-size: 10px; font-weight: 600; text-align: center; line-height: 1.1; 
+    word-break: break-all; overflow: hidden; max-height: 22px; color: var(--text);
+}
+
+.overall-pyramid .tier-row[data-t="S"] .tier-items { max-width: 30%; }
+.overall-pyramid .tier-row[data-t="A"] .tier-items { max-width: 50%; }
+.overall-pyramid .tier-row[data-t="B"] .tier-items { max-width: 70%; }
+.overall-pyramid .tier-row[data-t="C"] .tier-items { max-width: 85%; }
+.overall-pyramid .tier-row[data-t="D"] .tier-items { max-width: 100%; }
+
+@media print {
+    body, html { background: #fff !important; color: #000 !important; }
+    #main-header, .bottom-nav, .floating-top, #btn-back-tier, #btn-print-tier { display: none !important; }
+    #main-container { padding: 0 !important; margin: 0 !important; width: 100% !important; max-width:none !important;}
+    .view-section { padding: 0 !important; }
+    #view-tierchart { display: block !important; }
+    body[data-theme="dark"] .tier-brand-tile .img-wrap, .tier-brand-tile .img-wrap { border: 1px solid #ccc !important; }
+    body[data-theme="dark"] .tier-brand-tile span { color: #000 !important; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+}
 
 /* Floating Top */
 .floating-top {
