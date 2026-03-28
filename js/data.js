@@ -69,7 +69,7 @@ const BRANDS = [
       "knit"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "./assets/logos/ss_alaïa.png",
+    "logo_url": "./assets/logos/svg/ss_alaïa.svg",
     "logo_fallback": "initial",
     "notes": "파리 쿠튀르 하우스, 니트·바디컨 전문",
     "chosung": "ㅇㄹㅇㅇ",
@@ -95,7 +95,7 @@ const BRANDS = [
       "silk"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "./assets/logos/samsung_lemaire.png",
+    "logo_url": "./assets/logos/svg/ss_lemaire.svg",
     "logo_fallback": "clearbit",
     "notes": "미니멀 프렌치 컨템포러리",
     "chosung": "ㄹㅁㄹ",
@@ -123,7 +123,7 @@ const BRANDS = [
       "special fabrics"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/commedesgarcons.com?size=120",
+    "logo_url": "./assets/logos/svg/ss_commedesgarçons.svg",
     "logo_fallback": "clearbit",
     "notes": "아방가르드 패션의 대명사",
     "chosung": "ㄲㄷㄱㄹㅅ",
@@ -150,7 +150,7 @@ const BRANDS = [
       "special textiles"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/isseymiyake.com?size=120",
+    "logo_url": "./assets/logos/ss_isseymiyake.png",
     "logo_fallback": "clearbit",
     "notes": "플리츠 소재 변형 주의, 다림질 금지",
     "chosung": "ㅇㅅㅇㅁㅇㅋ",
@@ -178,7 +178,7 @@ const BRANDS = [
       "leather"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/jacquemus.com?size=120",
+    "logo_url": "./assets/logos/svg/ss_jacquemus.svg",
     "logo_fallback": "clearbit",
     "notes": "남프랑스 감성 모던 럭셔리",
     "chosung": "ㅈㅋㅁㅅ",
@@ -204,7 +204,7 @@ const BRANDS = [
       "technical fabrics"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/ss_juunj.png",
+    "logo_url": "./assets/logos/svg/ss_juunj.svg",
     "logo_fallback": "initial",
     "notes": "정욱준 디자이너 브랜드",
     "chosung": "ㅈㅈ",
@@ -356,7 +356,7 @@ const BRANDS = [
       "silk"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/ss_theaperture.png",
+    "logo_url": "./assets/logos/svg/ss_theaperture.svg",
     "logo_fallback": "initial",
     "notes": "뉴 클래식 컨셉",
     "chosung": "ㄷㅇㅍㅊ",
@@ -452,7 +452,7 @@ const BRANDS = [
       "leather"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/rag-bone.com?size=120",
+    "logo_url": "./assets/logos/ss_ragbone.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄹㅇㅂ",
@@ -503,7 +503,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "https://logo.clearbit.com/suitsupply.com?size=120",
+    "logo_url": "./assets/logos/ss_suitsupply.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅅㅌㅅㅍㄹㅇ",
@@ -530,7 +530,7 @@ const BRANDS = [
       "fine cotton"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/ss_slowear.png",
+    "logo_url": "./assets/logos/svg/ss_slowear.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅅㄹㅇㅇ",
@@ -580,7 +580,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/ss_planc.png",
+    "logo_url": "./assets/logos/svg/ss_planc.svg",
     "logo_fallback": "initial",
     "notes": "마르니 창립자 딸 캐롤리나 카스틸리오니",
     "chosung": "ㅍㄹㅆ",
@@ -606,7 +606,7 @@ const BRANDS = [
       "sequins"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/aliceandolivia.com?size=120",
+    "logo_url": "./assets/logos/svg/ss_aliceolivia.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㄹㅅㅇㅇㄹㅂㅇ",
@@ -633,7 +633,7 @@ const BRANDS = [
       "cashmere blend"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/ami-paris.com?size=120",
+    "logo_url": "./assets/logos/ss_ami.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㅁ",
@@ -659,7 +659,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/maisonkitsune.com?size=120",
+    "logo_url": "./assets/logos/svg/ss_maisonkitsuné.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅁㅈㅋㅊㄴ",
@@ -684,7 +684,7 @@ const BRANDS = [
       "stretch"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/theory.com?size=120",
+    "logo_url": "./assets/logos/svg/ss_theory.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄸㅇㄹ",
@@ -710,7 +710,7 @@ const BRANDS = [
       "recycled"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/ganni.com?size=120",
+    "logo_url": "./assets/logos/svg/ss_ganni.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄱㄴ",
@@ -810,7 +810,7 @@ const BRANDS = [
       "premium wool"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "./assets/logos/hs_time.png",
+    "logo_url": "./assets/logos/svg/hs_time.svg",
     "logo_fallback": "initial",
     "notes": "Futuristic Modernity, 26년 부동 마니아층",
     "chosung": "ㅌㅇ",
@@ -837,7 +837,7 @@ const BRANDS = [
       "cashmere"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "./assets/logos/hs_mine.png",
+    "logo_url": "./assets/logos/svg/hs_mine.svg",
     "logo_fallback": "initial",
     "notes": "1988 런칭, 국내 최초 캐릭터 브랜드",
     "chosung": "ㅁㅇ",
@@ -863,7 +863,7 @@ const BRANDS = [
       "Italian yarn"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "./assets/logos/hs_thecashmere.png",
+    "logo_url": "./assets/logos/svg/hs_thecashmere.svg",
     "logo_fallback": "initial",
     "notes": "이태리/스코틀랜드 캐시미어 원사 70% 이상",
     "chosung": "ㄷㅋㅅㅁㅇ",
@@ -890,7 +890,7 @@ const BRANDS = [
       "embroidery"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/lanvin.com?size=120",
+    "logo_url": "./assets/logos/svg/hs_lanvin.svg",
     "logo_fallback": "clearbit",
     "notes": "1889 창립, 프렌치 꾸띄르",
     "chosung": "ㄹㅂ",
@@ -914,7 +914,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/hs_lanvincollection.png",
+    "logo_url": "./assets/logos/svg/hs_lanvincollection.svg",
     "logo_fallback": "initial",
     "notes": "한섬 전개 라이선스 브랜드",
     "chosung": "ㄹㅂㅋㄹㅅ",
@@ -940,7 +940,7 @@ const BRANDS = [
       "suede"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/bally.com?size=120",
+    "logo_url": "./assets/logos/hs_bally.png",
     "logo_fallback": "clearbit",
     "notes": "1851 스위스, 최고급 가죽",
     "chosung": "ㅂㄹ",
@@ -968,7 +968,7 @@ const BRANDS = [
       "super wool"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/canali.com?size=120",
+    "logo_url": "./assets/logos/hs_canali.png",
     "logo_fallback": "clearbit",
     "notes": "100% Made in Italy, 전 세계 100개 부티크",
     "chosung": "ㄲㄴㄹ",
@@ -993,7 +993,7 @@ const BRANDS = [
       "lace"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/rochas.com?size=120",
+    "logo_url": "./assets/logos/hs_rochas.png",
     "logo_fallback": "clearbit",
     "notes": "1925 파리, 글래머러스 & 실용적",
     "chosung": "ㄹㅅㅅ",
@@ -1019,7 +1019,7 @@ const BRANDS = [
       "silk"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/31philliplim.com?size=120",
+    "logo_url": "./assets/logos/hs_31philliplim.png",
     "logo_fallback": "clearbit",
     "notes": "미니멀·클래식·모던 경계",
     "chosung": "ㅍㄹㄹ",
@@ -1047,7 +1047,7 @@ const BRANDS = [
       "cotton blend"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/calvinklein.com?size=120",
+    "logo_url": "./assets/logos/hs_calvinklein.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅋㅂㅋㄹㅇ",
@@ -1074,7 +1074,7 @@ const BRANDS = [
       "nylon"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/dkny.com?size=120",
+    "logo_url": "./assets/logos/hs_dkny.png",
     "logo_fallback": "clearbit",
     "notes": "세계 25개국 240개 스토어",
     "chosung": "ㄷㅋㅇㅇㅇㅇ",
@@ -1099,7 +1099,7 @@ const BRANDS = [
       "silk blend"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/clubmonaco.com?size=120",
+    "logo_url": "./assets/logos/svg/hs_clubmonaco.svg",
     "logo_fallback": "clearbit",
     "notes": "1985 뉴욕 컨템포러리",
     "chosung": "ㅋㄹㅁㄴㅋ",
@@ -1127,7 +1127,7 @@ const BRANDS = [
       "denim"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/tommy.com?size=120",
+    "logo_url": "./assets/logos/svg/hs_tommyhilfiger.svg",
     "logo_fallback": "clearbit",
     "notes": "65개국 900개 스토어",
     "chosung": "ㅌㅁㅎㅍㄱ",
@@ -1153,7 +1153,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/tommy.com?size=120",
+    "logo_url": "./assets/logos/svg/hs_tommyjeans.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅌㅁㅈㅅ",
@@ -1179,7 +1179,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/ae.com?size=120",
+    "logo_url": "./assets/logos/hs_americaneagle.png",
     "logo_fallback": "clearbit",
     "notes": "17개국 100개+ 스토어",
     "chosung": "ㅇㅁㄹㅋㅇㄱ",
@@ -1229,7 +1229,7 @@ const BRANDS = [
       "wool blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/hs_systemhomme.png",
+    "logo_url": "./assets/logos/svg/hs_systemhomme.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅅㅅㅌㅇㅁ",
@@ -1276,7 +1276,7 @@ const BRANDS = [
       "denim"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/hs_sjyp.png",
+    "logo_url": "./assets/logos/svg/hs_sjyp.svg",
     "logo_fallback": "initial",
     "notes": "뉴 컨템포러리 데님 레이블",
     "chosung": "ㅇㅅㅈㅇㅇㅇㅍ",
@@ -1300,7 +1300,7 @@ const BRANDS = [
       "premium leather"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/hs_décke.png",
+    "logo_url": "./assets/logos/svg/hs_décke.svg",
     "logo_fallback": "initial",
     "notes": "Alternative Luxury",
     "chosung": "ㄷㅋ",
@@ -1323,7 +1323,7 @@ const BRANDS = [
       "wool blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/hs_lättbyt.png",
+    "logo_url": "./assets/logos/svg/hs_lättbyt.svg",
     "logo_fallback": "initial",
     "notes": "2016 런칭",
     "chosung": "ㄹㅌㅂㅇㅌ",
@@ -1348,7 +1348,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/hs_obzéé.png",
+    "logo_url": "./assets/logos/svg/hs_obzéé.svg",
     "logo_fallback": "initial",
     "notes": "1993 런칭, 중국 진출 성공",
     "chosung": "ㅇㅂㅈ",
@@ -1372,7 +1372,7 @@ const BRANDS = [
       "cotton blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/hs_o'2nd.png",
+    "logo_url": "./assets/logos/svg/hs_o'2nd.svg",
     "logo_fallback": "initial",
     "notes": "Pop Boutique 컨셉, 중국 진출",
     "chosung": "ㅇㅈㅅㅋ",
@@ -1421,7 +1421,7 @@ const BRANDS = [
       "hardware"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/hs_rougelounge.png",
+    "logo_url": "./assets/logos/svg/hs_rougelounge.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄹㅈㅇㄹㅇㅈ",
@@ -1447,7 +1447,7 @@ const BRANDS = [
       "premium wool"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/hs_timehomme.png",
+    "logo_url": "./assets/logos/svg/hs_timehomme.svg",
     "logo_fallback": "initial",
     "notes": "2000 런칭, Soft Luxury 표방",
     "chosung": "ㅌㅇㅇㅁ",
@@ -1470,7 +1470,7 @@ const BRANDS = [
       "varies by brand"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/hs_mue.png",
+    "logo_url": "./assets/logos/svg/hs_mue.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅁ",
@@ -1494,7 +1494,7 @@ const BRANDS = [
       "varies"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/hs_tomgreyhound.png",
+    "logo_url": "./assets/logos/svg/hs_tomgreyhound.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅌㄱㄹㅇㅎㅇㄷ",
@@ -1573,7 +1573,7 @@ const BRANDS = [
       "cashmere blend"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/dfrgroup.com?size=120",
+    "logo_url": "./assets/logos/lf_daks.png",
     "logo_fallback": "clearbit",
     "notes": "브리티시 정통 트래디셔널, 1894",
     "chosung": "ㄷㅅ",
@@ -1627,7 +1627,7 @@ const BRANDS = [
       "lace"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/lf_jillstuartnewyork.png",
+    "logo_url": "./assets/logos/svg/lf_jillstuartnewyork.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅈㅅㅌㅇㅌㄴㅇ",
@@ -1676,7 +1676,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/vanessabruno.com?size=120",
+    "logo_url": "./assets/logos/lf_vanessabruno.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅂㄴㅅㅂㄹㄴ",
@@ -1699,7 +1699,7 @@ const BRANDS = [
       "cotton blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/lf_athevanessabruno.png",
+    "logo_url": "./assets/logos/svg/lf_athevanessabruno.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄸㅂㄴㅅㅂㄹㄴ",
@@ -1725,7 +1725,7 @@ const BRANDS = [
       "suede"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/isabelmarant.com?size=120",
+    "logo_url": "./assets/logos/svg/lf_isabelmarant.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㅈㅂㅁㄹ",
@@ -1753,7 +1753,7 @@ const BRANDS = [
       "virgin wool"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/maxmara.com?size=120",
+    "logo_url": "./assets/logos/lf_maxmara.png",
     "logo_fallback": "clearbit",
     "notes": "101801 아이콘 코트",
     "chosung": "ㅁㅅㅁㄹ",
@@ -1778,7 +1778,7 @@ const BRANDS = [
       "merino"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/joseph-fashion.com?size=120",
+    "logo_url": "./assets/logos/svg/lf_joseph.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅅ",
@@ -1804,7 +1804,7 @@ const BRANDS = [
       "leather"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/vince.com?size=120",
+    "logo_url": "./assets/logos/lf_vince.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅂㅅ",
@@ -1930,7 +1930,7 @@ const BRANDS = [
       "mesh"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "https://logo.clearbit.com/reebok.com?size=120",
+    "logo_url": "./assets/logos/lf_reebok.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄹㅂ",
@@ -1976,7 +1976,7 @@ const BRANDS = [
       "synthetic leather"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "./assets/logos/lf_ilcorso.png",
+    "logo_url": "./assets/logos/svg/lf_ilcorso.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅋㄹㅅ",
@@ -2000,7 +2000,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/lf_raum.png",
+    "logo_url": "./assets/logos/svg/lf_raum.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄹㅇ",
@@ -2026,7 +2026,7 @@ const BRANDS = [
       "wool"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "https://logo.clearbit.com/barbour.com?size=120",
+    "logo_url": "./assets/logos/lf_barbour.png",
     "logo_fallback": "clearbit",
     "notes": "왁스 코팅 전문, 별도 왁싱 서비스 필요",
     "chosung": "ㅂㅂ",
@@ -2054,7 +2054,7 @@ const BRANDS = [
       "premium wool"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/armani.com?size=120",
+    "logo_url": "./assets/logos/si_giorgioarmani.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㄹㅈㅇㅇㄹㅁㄴ",
@@ -2081,7 +2081,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/armani.com?size=120",
+    "logo_url": "./assets/logos/si_emporioarmani.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㅍㄹㅇㅇㄹㅁㄴ",
@@ -2107,7 +2107,7 @@ const BRANDS = [
       "polyester"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "https://logo.clearbit.com/armaniexchange.com?size=120",
+    "logo_url": "./assets/logos/si_armaniexchange.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㄹㅁㄴㅇㅅㅊㅇㅈ",
@@ -2135,7 +2135,7 @@ const BRANDS = [
       "vicuña"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/brunellocucinelli.com?size=120",
+    "logo_url": "./assets/logos/si_brunellocucinelli.png",
     "logo_fallback": "clearbit",
     "notes": "캐시미어의 제왕, 리스크 TOP 1",
     "chosung": "ㅂㄹㄴㄹㅋㅊㄴㄹ",
@@ -2191,7 +2191,7 @@ const BRANDS = [
       "silk"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/rickowens.eu?size=120",
+    "logo_url": "./assets/logos/svg/si_rickowens.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄹㅇㅇㅅ",
@@ -2217,7 +2217,7 @@ const BRANDS = [
       "silk lining"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/paulsmith.com?size=120",
+    "logo_url": "./assets/logos/si_paulsmith.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅍㅅㅁㅅ",
@@ -2245,7 +2245,7 @@ const BRANDS = [
       "Gore-Tex"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/herno.com?size=120",
+    "logo_url": "./assets/logos/si_herno.png",
     "logo_fallback": "clearbit",
     "notes": "기능성 럭셔리 아우터",
     "chosung": "ㅇㄹㄴ",
@@ -2270,7 +2270,7 @@ const BRANDS = [
       "technical fabrics"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/jlindeberg.com?size=120",
+    "logo_url": "./assets/logos/svg/si_jlindeberg.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅇㄹㄷㅂㄱ",
@@ -2296,7 +2296,7 @@ const BRANDS = [
       "horsehair"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/akris.com?size=120",
+    "logo_url": "./assets/logos/svg/si_akris.svg",
     "logo_fallback": "clearbit",
     "notes": "스위스 쿠튀르, 더블페이스 기법",
     "chosung": "ㅇㅋㄹㅅ",
@@ -2321,7 +2321,7 @@ const BRANDS = [
       "patent leather"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/courreges.com?size=120",
+    "logo_url": "./assets/logos/si_courrèges.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅋㄹㅈ",
@@ -2373,7 +2373,7 @@ const BRANDS = [
       "hand-distressed"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "./assets/logos/si_enfantsrichesdéprimés.png",
+    "logo_url": "./assets/logos/svg/si_enfantsrichesdéprimés.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅍㄹㅅㄷㅍㄹㅁ",
@@ -2444,7 +2444,7 @@ const BRANDS = [
       "blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/si_g-cut.png",
+    "logo_url": "./assets/logos/svg/si_g-cut.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅈㅋ",
@@ -2491,7 +2491,7 @@ const BRANDS = [
       "blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/si_ilail.png",
+    "logo_url": "./assets/logos/svg/si_ilail.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄹㅇ",
@@ -2516,7 +2516,7 @@ const BRANDS = [
       "wool knit"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/stjohnknits.com?size=120",
+    "logo_url": "./assets/logos/si_stjohn.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅅㅈ",
@@ -2590,7 +2590,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/juicycouture.com?size=120",
+    "logo_url": "./assets/logos/si_juicycouture.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅅㄲㄸㄹ",
@@ -2615,7 +2615,7 @@ const BRANDS = [
       "nylon"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/nautica.com?size=120",
+    "logo_url": "./assets/logos/si_nautica.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄴㅌㅋ",
@@ -2639,7 +2639,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/harley-davidson.com?size=120",
+    "logo_url": "./assets/logos/svg/si_harley-davidsoncollections.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅎㄹㄷㅇㅂㅅㅋㄹㅅㅅ",
@@ -2691,7 +2691,7 @@ const BRANDS = [
       "silk"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "./assets/logos/kr_cambridgemembers.png",
+    "logo_url": "./assets/logos/svg/kr_cambridgemembers.svg",
     "logo_fallback": "initial",
     "notes": "프리미엄 라인은 S등급 적용",
     "chosung": "ㅋㅂㄹㅈㅁㅂㅅ",
@@ -2741,7 +2741,7 @@ const BRANDS = [
       "wool blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/kr_series.png",
+    "logo_url": "./assets/logos/svg/kr_series.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅅㄹㅈ",
@@ -2764,7 +2764,7 @@ const BRANDS = [
       "mixed recycled"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/kr_re;code.png",
+    "logo_url": "./assets/logos/svg/kr_re;code.svg",
     "logo_fallback": "initial",
     "notes": "업사이클링 전문",
     "chosung": "ㄹㅋㄷ",
@@ -2813,7 +2813,7 @@ const BRANDS = [
       "linen"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/kr_henrycotton's.png",
+    "logo_url": "./assets/logos/svg/kr_henrycotton's.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅎㄹㅋㅌ",
@@ -2915,7 +2915,7 @@ const BRANDS = [
       "technical"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/gfore.com?size=120",
+    "logo_url": "./assets/logos/svg/kr_g_fore.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅍㅇ",
@@ -2989,7 +2989,7 @@ const BRANDS = [
       "silk"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/marcjacobs.com?size=120",
+    "logo_url": "./assets/logos/kr_marcjacobs.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅁㅋㅈㅇㅋㅅ",
@@ -3040,7 +3040,7 @@ const BRANDS = [
       "linen"
     ],
     "wash_label": "프리미엄 세탁",
-    "logo_url": "https://logo.clearbit.com/iroparis.com?size=120",
+    "logo_url": "./assets/logos/kr_iro.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㄹ",
@@ -3063,7 +3063,7 @@ const BRANDS = [
       "varies"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/kr_commonground.png",
+    "logo_url": "./assets/logos/svg/kr_commonground.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅋㅁㄱㄹㅇㄷ",
@@ -3112,7 +3112,7 @@ const BRANDS = [
       "technical fabrics"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/kr_honmaclub.png",
+    "logo_url": "./assets/logos/svg/kr_honmaclub.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅎㅁㅋㄹ",
@@ -3161,7 +3161,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "일반 세탁",
-    "logo_url": "./assets/logos/fnf_mlbkids.png",
+    "logo_url": "./assets/logos/svg/fnf_mlbkids.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅇㅂㅋㅈ",
@@ -3187,7 +3187,7 @@ const BRANDS = [
       "technical"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/fnf_discoveryexpedition.png",
+    "logo_url": "./assets/logos/svg/fnf_discoveryexpedition.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㅅㅋㅂㄹㅇㅅㅍㄷㅅ",
@@ -3214,7 +3214,7 @@ const BRANDS = [
       "technical nylon"
     ],
     "wash_label": "VIP 특수세탁",
-    "logo_url": "https://logo.clearbit.com/duvetica.com?size=120",
+    "logo_url": "./assets/logos/fnf_duvetica.png",
     "logo_fallback": "clearbit",
     "notes": "2018 F&F 인수, 프리미엄 다운 전문",
     "chosung": "ㄷㅂㅌㅋ",
@@ -3263,7 +3263,7 @@ const BRANDS = [
       "canvas"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/suprafootwear.com?size=120",
+    "logo_url": "./assets/logos/fnf_supra.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅅㅍㄹ",
@@ -3289,7 +3289,7 @@ const BRANDS = [
       "cotton blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "https://logo.clearbit.com/sergiotacchini.com?size=120",
+    "logo_url": "./assets/logos/fnf_sergiotacchini.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅅㄹㅈㅇㅌㅋㄴ",
@@ -3318,7 +3318,7 @@ const BRANDS = [
       "leather"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "https://logo.clearbit.com/newbalance.com?size=120",
+    "logo_url": "./assets/logos/el_newbalance.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄴㅂㄹㅅ",
@@ -3342,7 +3342,7 @@ const BRANDS = [
       "synthetic"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "https://logo.clearbit.com/newbalance.com?size=120",
+    "logo_url": "./assets/logos/el_newbalancekids.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄴㅂㄹㅅㅋㅈ",
@@ -3416,7 +3416,7 @@ const BRANDS = [
       "cotton"
     ],
     "wash_label": "일반 세탁",
-    "logo_url": "./assets/logos/el_mixxo.png",
+    "logo_url": "./assets/logos/svg/el_mixxo.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅁㅆ",
@@ -3463,7 +3463,7 @@ const BRANDS = [
       "polyester blend"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "./assets/logos/el_enc.png",
+    "logo_url": "./assets/logos/svg/el_enc.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅇㅆ",
@@ -3535,7 +3535,7 @@ const BRANDS = [
       "synthetic"
     ],
     "wash_label": "일반 세탁",
-    "logo_url": "./assets/logos/el_folder/shupen.png",
+    "logo_url": "./assets/logos/svg/el_folder_shupen.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅍㄷ/ㅅㅍ",
@@ -3633,7 +3633,7 @@ const BRANDS = [
       "cotton blend"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/sj_thereable.png",
+    "logo_url": "./assets/logos/svg/sj_thereable.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㄹㅇㅂ",
@@ -3872,7 +3872,7 @@ const BRANDS = [
       "varies"
     ],
     "wash_label": "정밀 세탁",
-    "logo_url": "./assets/logos/dh_archive2253.png",
+    "logo_url": "./assets/logos/svg/dh_archive2253.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅋㅇㅂ2253",
@@ -3895,7 +3895,7 @@ const BRANDS = [
       "cotton blend"
     ],
     "wash_label": "표준 세탁",
-    "logo_url": "./assets/logos/dh_decave.png",
+    "logo_url": "./assets/logos/svg/dh_decave.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㅋㅂ",
