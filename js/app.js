@@ -23,6 +23,9 @@ document.addEventListener('DOMContentLoaded', () => {
     function syncViewToggles() {
         document.querySelectorAll('.toggle-list').forEach(btn => btn.classList.toggle('active', currentView === 'list'));
         document.querySelectorAll('.toggle-grid').forEach(btn => btn.classList.toggle('active', currentView === 'grid'));
+        document.querySelectorAll('.brand-logo-wrap').forEach(wrap => {
+            wrap.className = `brand-logo-wrap ${currentView}`;
+        });
     }
     syncViewToggles();
 
@@ -86,11 +89,12 @@ document.addEventListener('DOMContentLoaded', () => {
         <article class="brand-item">
             <div class="brand-card">
                 <div class="logo-container">
-                    <img src="${b.logo_url}" 
-                         width="100%" height="100%" style="object-fit: contain; border-radius: var(--radius-sm);"
-                         onerror="this.src='${b.logo_svg}'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex'}"
-                         alt="${b.name_en}" loading="lazy">
-                    <div class="avatar-fallback" style="display:none; width:100%; height:100%; background:${gradeColors[b.grade]}; color:#fff; align-items:center; justify-content:center; font-weight:800; font-size:20px;">
+                    <div class="brand-logo-wrap ${currentView}">
+                        <img src="${b.logo_url}" class="brand-logo"
+                             onerror="this.src='${b.logo_svg}'; this.onerror=function(){this.closest('.brand-logo-wrap').style.display='none'; this.closest('.logo-container').querySelector('.avatar-fallback').style.display='flex'}"
+                             alt="${b.name_en}" loading="lazy">
+                    </div>
+                    <div class="avatar-fallback" style="display:none; width:100%; height:100%; background:${gradeColors[b.grade]}; color:#fff; align-items:center; justify-content:center; font-weight:800; font-size:20px; border-radius: var(--radius-sm);">
                         ${b.name_en.charAt(0).toUpperCase()}
                     </div>
                 </div>

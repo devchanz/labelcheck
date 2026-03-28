@@ -39,6 +39,10 @@
     --grade-d: #42A5F5;
 }
 
+[data-theme="dark"] .brand-logo-wrap {
+    border: 1px solid #333 !important;
+}
+
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
 body {
@@ -135,6 +139,24 @@ main { max-width: 1200px; margin: 0 auto; }
     overflow: hidden; display: flex; flex-direction: column;
 }
 
+.brand-logo-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.brand-logo-wrap.list { width: 48px; height: 48px; padding: 4px; }
+.brand-logo-wrap.grid { width: 56px; height: 56px; padding: 6px; }
+.brand-logo-wrap img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    image-rendering: -webkit-optimize-contrast;
+}
+
 /* Expanded Details (Same for Both Views) */
 .brand-details {
     display: none; padding: 0 16px 16px 16px;
@@ -170,9 +192,9 @@ main { max-width: 1200px; margin: 0 auto; }
     padding: 12px 16px; cursor: pointer; position: relative;
 }
 .list-view .logo-container {
-    width: 48px; height: 48px; border-radius: var(--radius-sm); flex-shrink: 0;
+    width: 48px; height: 48px; flex-shrink: 0;
     display: flex; align-items: center; justify-content: center;
-    overflow: hidden; background: #fff; border: 1px solid var(--border);
+    position: relative;
 }
 .list-view .card-text-block {
     display: flex; flex-direction: column; justify-content: center; text-align: left;
@@ -212,10 +234,9 @@ main { max-width: 1200px; margin: 0 auto; }
     height: 160px; padding: 16px 8px; cursor: pointer; position: relative;
 }
 .grid-view .logo-container {
-    width: 56px; height: 56px; border-radius: var(--radius-md); flex-shrink: 0;
+    width: 56px; height: 56px; flex-shrink: 0;
     display: flex; align-items: center; justify-content: center;
-    overflow: hidden; background: #fff; border: 1px solid var(--border);
-    margin-bottom: 12px;
+    margin-bottom: 12px; position: relative;
 }
 .grid-view .card-text-block {
     display: flex; flex-direction: column; align-items: center; width: 100%;
