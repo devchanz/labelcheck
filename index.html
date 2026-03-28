@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>LabelCheck – 프리미엄 의류 등급 분류</title>
+    <meta name="description" content="155개 프리미엄 브랜드의 세탁 등급을 즉시 확인. 한국 주요 패션 기업 전 브랜드 수록.">
+    <meta property="og:title" content="LabelCheck">
+    <meta property="og:description" content="프리미엄 의류 브랜드 등급 분류 웹앱">
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#121212" id="theme-color-meta">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Fonts -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="light">
+
+    <header id="main-header">
+        <div class="header-top">
+            <div class="logo-area">
+                <i data-lucide="check-square" class="logo-icon" style="color:var(--grade-s)"></i>
+                <div>
+                    <h1>LabelCheck</h1>
+                </div>
+            </div>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                <i data-lucide="moon" class="dark-icon"></i>
+                <i data-lucide="sun" class="light-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-container" class="list-view">
+        <!-- View 1: Search -->
+        <section id="view-search" class="view-section active">
+            <div class="search-section">
+                <i data-lucide="search" class="search-icon" size="20"></i>
+                <input type="text" id="brand-search" class="search-input" placeholder="브랜드명 또는 초성 (예: ㄱㅎ)" autocomplete="off">
+            </div>
+            
+            <div id="search-history" class="search-history-row" style="display: none;"></div>
+
+            <div class="grade-filter-scroll">
+                <button class="grade-chip" data-grade="S">S</button>
+                <button class="grade-chip" data-grade="A">A</button>
+                <button class="grade-chip" data-grade="B">B</button>
+                <button class="grade-chip" data-grade="C">C</button>
+                <button class="grade-chip" data-grade="D">D</button>
+            </div>
+            
+            <div class="grade-legend">
+                S 초고가 특수세탁 | A 고가 프리미엄 | B 중고가 정밀 | C 중가 표준 | D 일반
+            </div>
+
+            <div class="count-header">
+                <span id="results-count" style="align-self: center;">검색결과: 0건</span>
+                <div class="view-toggle">
+                    <button class="toggle-list active">☰ 리스트</button>
+                    <button class="toggle-grid">▦ 그리드</button>
+                </div>
+            </div>
+
+            <div id="brand-list-search" class="brand-list-container">
+                <!-- Skeletons (Initial load) -->
+                <div class="brand-item skeleton-item"><div class="brand-card skeleton-card"><div class="skel-logo skeleton-box"></div><div style="flex:1"><div class="skel-text-main skeleton-box"></div><div class="skel-text-sub skeleton-box"></div><div class="skel-chips skeleton-box"></div></div><div class="skel-badge skeleton-box"></div></div></div>
+                <div class="brand-item skeleton-item"><div class="brand-card skeleton-card"><div class="skel-logo skeleton-box"></div><div style="flex:1"><div class="skel-text-main skeleton-box"></div><div class="skel-text-sub skeleton-box"></div><div class="skel-chips skeleton-box"></div></div><div class="skel-badge skeleton-box"></div></div></div>
+            </div>
+        </section>
+
+        <!-- View 2: By Grade -->
+        <section id="view-grade" class="view-section">
+            <div class="count-header" style="border-bottom:0">
+                <span style="font-size:14px; font-weight:600; color:var(--text-sec); align-self: center;">취급 등급별 분류</span>
+                <div class="view-toggle">
+                    <button class="toggle-list active">☰ 리스트</button>
+                    <button class="toggle-grid">▦ 그리드</button>
+                </div>
+            </div>
+            <div id="brand-list-grade" class="accordion-container">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+        <!-- View 3: By Company -->
+        <section id="view-company" class="view-section">
+            <div class="count-header" style="border-bottom:0">
+                <span style="font-size:14px; font-weight:600; color:var(--text-sec); align-self: center;">모기업 / 그룹사별 분류</span>
+                <div class="view-toggle">
+                    <button class="toggle-list active">☰ 리스트</button>
+                    <button class="toggle-grid">▦ 그리드</button>
+                </div>
+            </div>
+            <div id="brand-list-company" class="accordion-container">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Nav Fixed -->
+    <nav class="bottom-nav">
+        <button class="nav-btn active" data-target="view-search">
+            <i data-lucide="search" size="28"></i>
+            <span>검색</span>
+        </button>
+        <button class="nav-btn" data-target="view-grade">
+            <i data-lucide="bar-chart-2" size="28"></i>
+            <span>등급별</span>
+        </button>
+        <button class="nav-btn" data-target="view-company">
+            <i data-lucide="building-2" size="28"></i>
+            <span>기업별</span>
+        </button>
+    </nav>
+
+    <!-- Floating To Top -->
+    <div id="btn-top" class="floating-top">
+        <i data-lucide="arrow-up" size="20"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        lucide.createIcons();
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(()=>{});
+            });
+        }
+    </script>
+</body>
+</html>
