@@ -79,14 +79,34 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 4. Component Builders
+    function getDetailsHTML(b) {
+        const subs = b.sub_lines || [];
+        const riskText = b.risk_materials && b.risk_materials.length ? b.risk_materials.join(', ') : '해당없음';
+        return `
+            <div class="brand-details">
+                <div class="detail-row"><span class="detail-label">라인업 / 라벨 / 타겟</span><span class="detail-value">${subs.join(', ') || '-'}</span></div>
+                <div class="detail-row"><span class="detail-label">소속 기업</span><span class="detail-value">${b.parent_company}</span></div>
+                <div class="detail-row"><span class="detail-label">주의소재</span><span class="detail-value" style="color:var(--grade-s)">${riskText}</span></div>
+                <div class="detail-row" style="margin-top:16px;">
+                    <div class="wash-wrap" style="background:${gradeColors[b.grade]}15; color:${gradeColors[b.grade]};">
+                        <i data-lucide="info" style="width:14px;height:14px;"></i> ${b.wash_label}
+                    </div>
+                </div>
+                ${b.notes ? `<div class="detail-row" style="padding-top:12px; border-top:1px dashed var(--border); font-size:12px"><em>"${b.notes}"</em></div>` : ''}
+                <a href="${b.shop_url}" target="_blank" rel="noopener" class="shop-link-btn" style="background:${gradeColors[b.grade]}">
+                    🔗 공식몰에서 상품 조회
+                </a>
+            </div>
+        `;
+    }
+
     function renderCardHTML(b) {
         const subs = b.sub_lines || [];
         const visibleSub = subs.slice(0, 3).map(str => `<span class="sub-chip">${str}</span>`).join('');
         const overflow = subs.length > 3 ? `<span class="sub-chip" style="background:var(--surface); border:1px solid var(--border)">+${subs.length - 3}</span>` : '';
-        const riskText = b.risk_materials && b.risk_materials.length ? b.risk_materials.join(', ') : '해당없음';
 
         return `
-        <article class="brand-item">
+        <article class="brand-item" data-bid="${b.id}">
             <div class="brand-card">
                 <div class="logo-container">
                     <div class="brand-logo-wrap ${currentView}">
@@ -107,21 +127,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 
                 <div class="grade-badge-card" style="background:${gradeColors[b.grade]}">${b.grade}</div>
             </div>
-            
-            <div class="brand-details">
-                <div class="detail-row"><span class="detail-label">라인업 / 라벨 / 타겟</span><span class="detail-value">${subs.join(', ') || '-'}</span></div>
-                <div class="detail-row"><span class="detail-label">소속 기업</span><span class="detail-value">${b.parent_company}</span></div>
-                <div class="detail-row"><span class="detail-label">주의소재</span><span class="detail-value" style="color:var(--grade-s)">${riskText}</span></div>
-                <div class="detail-row" style="margin-top:16px;">
-                    <div class="wash-wrap" style="background:${gradeColors[b.grade]}15; color:${gradeColors[b.grade]};">
-                        <i data-lucide="info" style="width:14px;height:14px;"></i> ${b.wash_label}
-                    </div>
-                </div>
-                ${b.notes ? `<div class="detail-row" style="padding-top:12px; border-top:1px dashed var(--border); font-size:12px"><em>"${b.notes}"</em></div>` : ''}
-                <a href="${b.shop_url}" target="_blank" rel="noopener" class="shop-link-btn" style="background:${gradeColors[b.grade]}">
-                    🔗 공식몰에서 상품 조회
-                </a>
-            </div>
         </article>
         `;
     }
@@ -132,15 +137,37 @@ document.addEventListener('DOMContentLoaded', () => {
                 const parent = card.closest('.brand-item');
                 const wasExpanded = parent.classList.contains('expanded');
                 
-                if (currentView === 'grid') {
-                    // Collapse any others in grid view so it looks clean (spans full width)
-                    const accList = parent.closest('.brand-list-container');
-                    if (accList) {
-                        accList.querySelectorAll('.brand-item.expanded').forEach(item => item.classList.remove('expanded'));
-                    }
+                // Clean up any previously expanded items
+                const accList = parent.closest('.brand-list-container');
+                if (accList) {
+                    accList.querySelectorAll('.brand-item.expanded').forEach(item => {
+                        item.classList.remove('expanded');
+                        const cardEl = item.querySelector('.brand-card');
+                        if (cardEl) {
+                            cardEl.style.height = "";
+                            cardEl.classList.remove('expanded');
+                        }
+                        const det = item.querySelector('.brand-details');
+                        if (det) det.remove();
+                    });
                 }
                 
-                if (!wasExpanded) parent.classList.add('expanded');
+                if (!wasExpanded) {
+                    parent.classList.add('expanded');
+                    card.style.height = "auto";
+                    card.classList.add('expanded');
+                    const b = BRANDS.find(x => x.id === parent.getAttribute('data-bid'));
+                    if (b) {
+                        parent.insertAdjacentHTML('beforeend', getDetailsHTML(b));
+                        lucide.createIcons();
+                    }
+                } else {
+                    parent.classList.remove('expanded');
+                    card.style.height = "";
+                    card.classList.remove('expanded');
+                    const det = parent.querySelector('.brand-details');
+                    if (det) det.remove();
+                }
             });
         });
         lucide.createIcons();
