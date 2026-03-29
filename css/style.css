@@ -319,44 +319,64 @@ main { max-width: 1200px; margin: 0 auto; }
 .empty-state p { font-size: 14px; margin-top: 8px; }
 .btn-reset { margin-top: 16px; min-height: 44px; padding: 0 20px; background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius-md); color: var(--text); font-weight: 600; cursor: pointer; }
 
-/* Accordion Headers (Tab 2, Tab 3) */
-.acc-header {
+/* Accordion Sections (Tab 2, Tab 3) */
+.grade-section { margin-bottom: 12px; }
+.section-header {
     display: flex; justify-content: space-between; align-items: center;
-    padding: 16px; background: var(--surface); border: 1px solid var(--border);
-    border-left: 4px solid var(--border);
+    padding: 16px 20px; background: var(--surface); border: 1px solid var(--border);
     border-radius: var(--radius-md); font-size: 16px; font-weight: 700; cursor: pointer;
-    margin-bottom: 8px; min-height: 56px; transition: background-color 0.2s;
+    transition: background-color 0.2s;
 }
-.acc-header:active { background-color: var(--hover-bg); }
-.acc-header[data-grade="S"] { border-left-color: var(--grade-s); }
-.acc-header[data-grade="A"] { border-left-color: var(--grade-a); }
-.acc-header[data-grade="B"] { border-left-color: var(--grade-b); }
-.acc-header[data-grade="C"] { border-left-color: var(--grade-c); }
-.acc-header[data-grade="D"] { border-left-color: var(--grade-d); }
-.acc-header.bg-comp { border-left-color: var(--text-sec); }
+.section-header:active { background-color: var(--hover-bg); }
+.section-header[data-grade="S"] { border-left: 4px solid var(--grade-s); }
+.section-header[data-grade="A"] { border-left: 4px solid var(--grade-a); }
+.section-header[data-grade="B"] { border-left: 4px solid var(--grade-b); }
+.section-header[data-grade="C"] { border-left: 4px solid var(--grade-c); }
+.section-header[data-grade="D"] { border-left: 4px solid var(--grade-d); }
 
-.acc-content { display: none; padding-bottom: 16px; }
-.acc-section.expanded .acc-content { display: block; animation: fadeIn 0.3s ease; }
-.acc-section.expanded .acc-header { border-bottom-left-radius: 0; border-bottom-right-radius: 0; margin-bottom:0; border-bottom: none; background-color: var(--hover-bg);}
+.section-content {
+    margin-bottom: 24px;
+    padding-top: 12px;
+}
+.section-content .brand-list-container {
+    margin-bottom: 12px;
+}
 
 /* =========================================
    TIER CHART STYLES (Print Optimized)
    ========================================= */
-.tier-row { display: flex; flex-direction: column; align-items: center; margin-bottom: 16px; width: 100%; }
-.tier-header-bar {
-    width: 100%; padding: 6px 12px; color: #fff; font-weight: 800; font-size: 14px;
-    display: flex; justify-content: space-between; border-radius: 4px; margin-bottom: 12px;
+#tier-chart-content { 
+    transform-origin: top center; 
+    transition: transform 0.2s ease;
 }
-.tier-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; width: 100%;}
-.tier-brand-tile { display: flex; flex-direction: column; align-items: center; width: 44px; }
+.tier-row { 
+    display: flex; flex-direction: column; align-items: center; 
+    margin-bottom: 24px; width: 100%; min-height: 100px;
+}
+.tier-header-bar {
+    width: 100%; padding: 8px 16px; color: #fff; font-weight: 800; font-size: 14px;
+    display: flex; justify-content: space-between; border-radius: 8px; margin-bottom: 16px;
+}
+.tier-header-bar span:first-child { font-size: 28px; font-weight: 800; }
+.tier-items { 
+    display: flex; flex-wrap: wrap; justify-content: center; 
+    gap: 16px 12px; width: 100%;
+}
+.tier-brand-tile { 
+    display: flex; flex-direction: column; align-items: center; 
+    width: 72px; cursor: pointer; position: relative;
+    transition: transform 0.1s;
+}
+.tier-brand-tile:active { transform: scale(0.95); }
 .tier-brand-tile .img-wrap {
-    width: 32px; height: 32px; background: #fff; border: 1px solid var(--border); border-radius: 4px;
-    display: flex; align-items: center; justify-content: center; margin-bottom: 4px; padding: 2px;
+    width: 56px; height: 56px; background: #fff; border: 1px solid var(--border); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 6px; padding: 4px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
 }
 .tier-brand-tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .tier-brand-tile span {
-    font-size: 10px; font-weight: 600; text-align: center; line-height: 1.1; 
-    word-break: break-all; overflow: hidden; max-height: 22px; color: var(--text);
+    font-size: 13px; font-weight: 600; text-align: center; line-height: 1.2; 
+    word-break: break-all; overflow: hidden; max-height: 32px; color: var(--text);
 }
 
 .overall-pyramid .tier-row[data-t="S"] .tier-items { max-width: 30%; }
@@ -367,10 +387,12 @@ main { max-width: 1200px; margin: 0 auto; }
 
 @media print {
     body, html { background: #fff !important; color: #000 !important; }
-    #main-header, .bottom-nav, .floating-top, #btn-back-tier, #btn-print-tier { display: none !important; }
+    #main-header, .bottom-nav, .floating-top, #btn-back-tier, #btn-print-tier, #zoom-controls, #tier-tooltip { display: none !important; }
     #main-container { padding: 0 !important; margin: 0 !important; width: 100% !important; max-width:none !important;}
     .view-section { padding: 0 !important; }
     #view-tierchart { display: block !important; }
+    .tier-row { page-break-inside: avoid; margin-bottom: 40px; }
+    #tier-chart-content { transform: scale(1) !important; width: 100% !important; }
     body[data-theme="dark"] .tier-brand-tile .img-wrap, .tier-brand-tile .img-wrap { border: 1px solid #ccc !important; }
     body[data-theme="dark"] .tier-brand-tile span { color: #000 !important; }
     * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
@@ -385,6 +407,24 @@ main { max-width: 1200px; margin: 0 auto; }
     box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: 0.3s; z-index: 900;
 }
 .floating-top.visible { opacity: 1; pointer-events: auto; }
+
+/* Tooltip */
+.tier-tooltip {
+    background: #fff;
+    color: #212121;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    max-width: 280px;
+    font-size: 13px;
+    line-height: 1.4;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+[data-theme="dark"] .tier-tooltip {
+    background: #2a2a2a;
+    color: #e0e0e0;
+    border-color: rgba(255,255,255,0.1);
+}
 
 /* Fixed Bottom Nav */
 .bottom-nav {

@@ -1,5 +1,52 @@
-const GRADES = ['S', 'A', 'B', 'C', 'D'];
-const gradeColors = { S: '#DC3A3A', A: '#F48C06', B: '#FFB800', C: '#2D6A4F', D: '#495057' };
+// Global Tooltip handling
+let tooltipTimeout;
+window.showTooltip = function(e) {
+    const tile = e.currentTarget;
+    const brandId = tile.getAttribute('data-brand-id');
+    const brand = BRANDS.find(b => b.id === brandId);
+    if (!brand) return;
+
+    clearTimeout(tooltipTimeout);
+    tooltipTimeout = setTimeout(() => {
+        const tooltip = document.getElementById('tier-tooltip');
+        tooltip.innerHTML = `
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+                <div style="width:48px; height:48px; border:1px solid var(--border); border-radius:4px; padding:4px; background:#fff; display:flex; align-items:center; justify-content:center;">
+                    <img src="${brand.logo_url}" onerror="this.src='${brand.logo_svg}'" style="max-width:100%; max-height:100%; object-fit:contain;">
+                </div>
+                <div>
+                    <div style="font-weight:800; font-size:14px;">${brand.name_en}</div>
+                    <div style="font-size:12px; color:var(--text-sec);">${brand.name_ko}</div>
+                </div>
+            </div>
+            <div style="margin-bottom:8px;"><span style="font-weight:700; opacity:0.7;">소속 기업:</span> ${brand.parent_company}</div>
+            <div style="margin-bottom:8px;"><span style="font-weight:700; opacity:0.7;">주요 라인업:</span> ${brand.sub_lines.join(', ')}</div>
+            <div style="margin-bottom:8px;"><span style="font-weight:700; opacity:0.7;">주의 소재:</span> <span style="color:#f48c06; font-weight:700;">${brand.risk_materials.join(', ')}</span></div>
+            <div><span style="font-weight:700; opacity:0.7;">세탁 등급:</span> ${brand.wash_label}</div>
+        `;
+        
+        tooltip.style.display = 'block';
+        const rect = tile.getBoundingClientRect();
+        const ttRect = tooltip.getBoundingClientRect();
+        
+        let top = rect.top - ttRect.height - 10;
+        let left = rect.left + (rect.width / 2) - (ttRect.width / 2);
+        
+        // Overflow protection
+        if (top < 10) top = rect.bottom + 10;
+        if (left < 10) left = 10;
+        if (left + ttRect.width > window.innerWidth - 10) left = window.innerWidth - ttRect.width - 10;
+        
+        tooltip.style.top = top + 'px';
+        tooltip.style.left = left + 'px';
+    }, 200);
+};
+
+window.hideTooltip = function() {
+    clearTimeout(tooltipTimeout);
+    const tooltip = document.getElementById('tier-tooltip');
+    tooltip.style.display = 'none';
+};
 
 // Global toggle for grade/company accordions
 window.toggleSection = function(header) {
@@ -84,7 +131,12 @@ document.addEventListener('DOMContentLoaded', () => {
         bottomSheet: document.getElementById('bottom-sheet'),
         sheetContent: document.getElementById('bottom-sheet-content'),
         btnCloseSheet: document.getElementById('btn-close-sheet'),
-        dragHandle: document.querySelector('.sheet-drag-handle')
+        dragHandle: document.querySelector('.sheet-drag-handle'),
+        // Task 2 Zoom/Tooltip Elements
+        zoomIn: document.getElementById('zoom-in'),
+        zoomOut: document.getElementById('zoom-out'),
+        zoomPercent: document.getElementById('zoom-percent'),
+        tierTooltip: document.getElementById('tier-tooltip')
     };
     if (elements.searchList) elements.searchList.classList.add('brand-list-container');
 
@@ -297,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const isExpanded = (g === 'S'); // Default S to expanded
             html += `
             <div class="grade-section">
-                <div class="section-header" onclick="toggleSection(this)" data-grade="${g}" style="display:flex; justify-content:space-between; align-items:center; padding:16px; border:1px solid var(--border); border-radius:12px; margin-bottom:12px; background:var(--surface); cursor:pointer;">
+                <div class="section-header" onclick="toggleSection(this)" data-grade="${g}">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span class="grade-badge-card" style="position:static; background:${gradeColors[g]}">${g}</span>
                         <span style="font-weight:700;">${list.length}</span>
@@ -325,7 +377,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const isExpanded = (idx === 0); // Default first company to expanded
             html += `
             <div class="grade-section">
-                <div class="section-header" onclick="toggleSection(this)" style="display:flex; justify-content:space-between; align-items:center; padding:16px; border:1px solid var(--border); border-radius:12px; margin-bottom:12px; background:var(--surface); cursor:pointer;">
+                <div class="section-header" onclick="toggleSection(this)">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span style="font-weight:700;">${comp}</span>
                         <span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${list.length})</span>
@@ -348,7 +400,7 @@ document.addEventListener('DOMContentLoaded', () => {
             others = SearchEngine.sortDefault(others);
             html += `
             <div class="grade-section">
-                <div class="section-header" onclick="toggleSection(this)" style="display:flex; justify-content:space-between; align-items:center; padding:16px; border:1px solid var(--border); border-radius:12px; margin-bottom:12px; background:var(--surface); cursor:pointer;">
+                <div class="section-header" onclick="toggleSection(this)">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span style="font-weight:700;">기타 독립브랜드</span><span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${others.length})</span>
                     </div>
@@ -384,9 +436,9 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             html += `
             <div class="tier-row" data-t="${g}">
-                <div class="tier-header-bar" style="background:${bgColor}"><span>Tier ${g}</span><span>${tierBrands.length}</span></div>
+                <div class="tier-header-bar" style="background:${bgColor}"><span>${g}</span><span>${tierBrands.length} Brands</span></div>
                 <div class="tier-items">
-                    ${tierBrands.map(b => `<div class="tier-brand-tile"><div class="img-wrap"><img src="${b.logo_url}" onerror="this.src='${b.logo_svg}'"></div><span>${b.name_en}</span></div>`).join('')}
+                    ${tierBrands.map(b => `<div class="tier-brand-tile" data-brand-id="${b.id}" onmouseover="showTooltip(event)" onmouseout="hideTooltip()" onclick="showTooltip(event)"><div class="img-wrap"><img src="${b.logo_url}" onerror="this.src='${b.logo_svg}'"></div><span>${b.name_en}</span></div>`).join('')}
                 </div>
             </div>`;
         });
@@ -420,11 +472,33 @@ document.addEventListener('DOMContentLoaded', () => {
         bindAccordions(elements.companyList);
     }, 50);
 
+    // Task 2b: Zoom Controller
+    let currentZoom = parseFloat(localStorage.getItem('labelcheck-tier-zoom') || '1.0');
+    function updateZoom(newZ) {
+        currentZoom = Math.max(0.75, Math.min(1.5, newZ));
+        localStorage.setItem('labelcheck-tier-zoom', currentZoom);
+        elements.tierChartContent.style.transform = `scale(${currentZoom})`;
+        elements.zoomPercent.textContent = Math.round(currentZoom * 100) + '%';
+        // Adjust chart content margin to compensate for scale vertical shrinkage if needed
+        elements.tierChartContent.style.marginBottom = (currentZoom < 1 ? - (1-currentZoom)*50 : 0) + '%';
+    }
+    updateZoom(currentZoom);
+
+    elements.zoomIn.addEventListener('click', () => updateZoom(currentZoom + 0.25));
+    elements.zoomOut.addEventListener('click', () => updateZoom(currentZoom - 0.25));
+
     // Global Scroll Top
     window.addEventListener('scroll', () => {
         if(window.scrollY > 300) elements.btnTop.classList.add('visible');
         else elements.btnTop.classList.remove('visible');
     });
     elements.btnTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+    // Initial tooltips for mobile (tap to dismiss elsewhere)
+    document.addEventListener('touchstart', (e) => {
+        if (!e.target.closest('.tier-brand-tile') && elements.tierTooltip.style.display === 'block') {
+            hideTooltip();
+        }
+    });
     
 });
