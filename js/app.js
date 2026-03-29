@@ -1,6 +1,18 @@
-/**
- * [LabelCheck] v2.3 - Simplified App Logic
- */
+const GRADES = ['S', 'A', 'B', 'C', 'D'];
+const gradeColors = { S: '#DC3A3A', A: '#F48C06', B: '#FFB800', C: '#2D6A4F', D: '#495057' };
+
+// Global toggle for grade/company accordions
+window.toggleSection = function(header) {
+    const content = header.nextElementSibling; // .section-content
+    const chevron = header.querySelector('.chevron');
+    if (content.style.display === 'none') {
+        content.style.display = ''; // show (reverts to CSS default)
+        chevron.textContent = '▲';
+    } else {
+        content.style.display = 'none'; // hide
+        chevron.textContent = '▼';
+    }
+};
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Storage & Init
@@ -282,17 +294,20 @@ document.addEventListener('DOMContentLoaded', () => {
         GRADES.forEach(g => {
             let list = BRANDS.filter(b => b.grade === g);
             list = SearchEngine.sortAlphabetical(list);
+            const isExpanded = (g === 'S'); // Default S to expanded
             html += `
-            <div class="acc-section expanded">
-                <div class="acc-header" data-grade="${g}">
+            <div class="grade-section">
+                <div class="section-header" onclick="toggleSection(this)" data-grade="${g}" style="display:flex; justify-content:space-between; align-items:center; padding:16px; border:1px solid var(--border); border-radius:12px; margin-bottom:12px; background:var(--surface); cursor:pointer;">
                     <div style="display:flex;align-items:center;gap:8px">
                         <span class="grade-badge-card" style="position:static; background:${gradeColors[g]}">${g}</span>
-                        <span>${list.length}</span>
+                        <span style="font-weight:700;">${list.length}</span>
                     </div>
-                    <i data-lucide="chevron-down" class="acc-icon" style="transition:0.3s; transform:rotate(180deg)"></i>
+                    <span class="chevron" style="font-size:14px; color:var(--text-sec)">${isExpanded ? '▲' : '▼'}</span>
                 </div>
-                <div class="acc-content brand-list-container" style="padding:16px 0">
-                    ${list.map(renderCardHTML).join('')}
+                <div class="section-content" style="display:${isExpanded ? '' : 'none'}">
+                    <div class="brand-list-container">
+                        ${list.map(renderCardHTML).join('')}
+                    </div>
                 </div>
             </div>`;
         });
@@ -303,24 +318,27 @@ document.addEventListener('DOMContentLoaded', () => {
     // 7. Build Company Tab
     function buildCompanyTab() {
         let html = '';
-        COMPANIES.forEach(comp => {
+        COMPANIES.forEach((comp, idx) => {
             let list = BRANDS.filter(b => b.parent_company === comp);
             list = SearchEngine.sortDefault(list);
             let totalS = list.filter(b=>b.grade==='S').length;
+            const isExpanded = (idx === 0); // Default first company to expanded
             html += `
-            <div class="acc-section">
-                <div class="acc-header bg-comp">
+            <div class="grade-section">
+                <div class="section-header" onclick="toggleSection(this)" style="display:flex; justify-content:space-between; align-items:center; padding:16px; border:1px solid var(--border); border-radius:12px; margin-bottom:12px; background:var(--surface); cursor:pointer;">
                     <div style="display:flex;align-items:center;gap:8px">
-                        <span>${comp}</span>
+                        <span style="font-weight:700;">${comp}</span>
                         <span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${list.length})</span>
                     </div>
                     <div style="display:flex;align-items:center;gap:8px;">
                         ${totalS > 0 ? `<span style="font-size:11px; background:var(--grade-s); padding:2px 6px; border-radius:4px; color:#fff">S ${totalS}</span>` : ''}
-                        <i data-lucide="chevron-down" class="acc-icon" style="transition:0.3s;"></i>
+                        <span class="chevron" style="font-size:14px; color:var(--text-sec)">${isExpanded ? '▲' : '▼'}</span>
                     </div>
                 </div>
-                <div class="acc-content brand-list-container" style="padding:16px 0">
-                    ${list.map(renderCardHTML).join('')}
+                <div class="section-content" style="display:${isExpanded ? '' : 'none'}">
+                    <div class="brand-list-container">
+                        ${list.map(renderCardHTML).join('')}
+                    </div>
                 </div>
             </div>`;
         });
@@ -329,15 +347,17 @@ document.addEventListener('DOMContentLoaded', () => {
         if (others.length) {
             others = SearchEngine.sortDefault(others);
             html += `
-            <div class="acc-section">
-                <div class="acc-header bg-comp">
+            <div class="grade-section">
+                <div class="section-header" onclick="toggleSection(this)" style="display:flex; justify-content:space-between; align-items:center; padding:16px; border:1px solid var(--border); border-radius:12px; margin-bottom:12px; background:var(--surface); cursor:pointer;">
                     <div style="display:flex;align-items:center;gap:8px">
-                        <span>기타 독립브랜드</span><span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${others.length})</span>
+                        <span style="font-weight:700;">기타 독립브랜드</span><span style="font-size:12px; color:var(--text-sec); font-weight:500;">(${others.length})</span>
                     </div>
-                    <i data-lucide="chevron-down" class="acc-icon" style="transition:0.3s;"></i>
+                    <span class="chevron" style="font-size:14px; color:var(--text-sec)">▼</span>
                 </div>
-                <div class="acc-content brand-list-container" style="padding:16px 0">
-                    ${others.map(renderCardHTML).join('')}
+                <div class="section-content" style="display:none">
+                    <div class="brand-list-container">
+                        ${others.map(renderCardHTML).join('')}
+                    </div>
                 </div>
             </div>`;
         }
@@ -346,17 +366,9 @@ document.addEventListener('DOMContentLoaded', () => {
         bindCardEvents(elements.companyList);
     }
 
+    // Legacy - not used anymore now that we're using onclick="toggleSection(this)" natively
     function bindAccordions(container) {
-        container.querySelectorAll('.acc-header').forEach(hdr => {
-            hdr.addEventListener('click', () => {
-                const sec = hdr.closest('.acc-section');
-                sec.classList.toggle('expanded');
-                const icon = hdr.querySelector('.acc-icon');
-                if (icon) icon.style.transform = sec.classList.contains('expanded') ? 'rotate(180deg)' : 'rotate(0deg)';
-                const btnBox = window.getComputedStyle(hdr).backgroundColor;
-                setTimeout(() => { hdr.style.backgroundColor = ""; }, 150); // visual active ping handling
-            });
-        });
+        // preserved gracefully as empty operation
     }
 
     // 8. Tier Chart Builder
