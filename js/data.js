@@ -6,6 +6,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "200~500만원",
+    "price_detail": "MTM 수트 300~500만원대 / 기성복 자켓 150~300만원대",
+    "brand_type": "own",
     "category": "남성복",
     "sub_lines": [
       "Bespoke",
@@ -17,7 +19,7 @@ const BRANDS = [
       "silk",
       "vicuña"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 100% 수작업 공정 — 반드시 하이엔드 전문 세탁점 의뢰",
     "logo_url": "./assets/logos/ss_lansmere.png",
     "logo_fallback": "initial",
     "notes": "최고급 남성 수트, 해외 고가 원단 편집숍 겸업",
@@ -33,6 +35,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "150~400만원",
+    "price_detail": "코트 200~400만원대 / 원피스 100~150만원대",
+    "brand_type": "own",
     "category": "여성복",
     "sub_lines": [
       "Premium Women's"
@@ -41,7 +45,7 @@ const BRANDS = [
       "cashmere",
       "silk"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 고가 천연소재(캐시미어/실크) 비중 매우 높음 — 스팀 주의",
     "logo_url": "./assets/logos/ss_lebeige.png",
     "logo_fallback": "initial",
     "notes": "시니어 타겟 고급 여성복",
@@ -57,6 +61,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "200~800만원",
+    "price_detail": "니트 원피스 200~500만원대 / 가방 150~300만원대",
+    "brand_type": "import",
     "category": "여성복",
     "sub_lines": [
       "RTW",
@@ -68,7 +74,7 @@ const BRANDS = [
       "leather",
       "knit"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 특수 펀칭 가죽 및 고밀도 니트 — 마찰 및 올풀림 주의",
     "logo_url": "./assets/logos/svg/ss_alaïa.svg",
     "logo_fallback": "initial",
     "notes": "파리 쿠튀르 하우스, 니트·바디컨 전문",
@@ -84,6 +90,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "100~300만원",
+    "price_detail": "코트 150~300만원대 / 범백 100~200만원대",
+    "brand_type": "import",
     "category": "캐주얼",
     "sub_lines": [
       "Men",
@@ -94,7 +102,7 @@ const BRANDS = [
       "wool",
       "silk"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 드라이클리닝 편차 주의 — 가죽 트리밍 이염 주의",
     "logo_url": "./assets/logos/svg/ss_lemaire.svg",
     "logo_fallback": "clearbit",
     "notes": "미니멀 프렌치 컨템포러리",
@@ -110,6 +118,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "80~500만원",
+    "price_detail": "셔츠 30~50만원대 / 재킷 80~200만원대 / 가디건 35~50만원대",
+    "brand_type": "import",
     "category": "캐주얼",
     "sub_lines": [
       "PLAY",
@@ -122,7 +132,7 @@ const BRANDS = [
       "wool",
       "special fabrics"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 하트 와펜 및 특수 프린팅 — 건조기 및 고온 다림질 절대 금지",
     "logo_url": "./assets/logos/svg/ss_commedesgarçons.svg",
     "logo_fallback": "clearbit",
     "notes": "아방가르드 패션의 대명사",
@@ -138,6 +148,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "80~400만원",
+    "price_detail": "플리츠 플리즈 40~100만원대 / 바오바오 50~120만원대",
+    "brand_type": "import",
     "category": "여성복",
     "sub_lines": [
       "Pleats Please",
@@ -149,7 +161,7 @@ const BRANDS = [
       "pleats polyester",
       "special textiles"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 플리츠 가공 — 열에 매우 취약함. 건조기/다림질 절대 금지",
     "logo_url": "./assets/logos/ss_isseymiyake.png",
     "logo_fallback": "clearbit",
     "notes": "플리츠 소재 변형 주의, 다림질 금지",
@@ -165,6 +177,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "S",
     "price_range": "80~300만원",
+    "price_detail": "가방 80~150만원대 / 의류 50~150만원대",
+    "brand_type": "import",
     "category": "여성복",
     "sub_lines": [
       "Women",
@@ -177,7 +191,7 @@ const BRANDS = [
       "silk",
       "leather"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ 린넨 소재 변형 주의 — 밝은 색상 오염 복구 어려움",
     "logo_url": "./assets/logos/svg/ss_jacquemus.svg",
     "logo_fallback": "clearbit",
     "notes": "남프랑스 감성 모던 럭셔리",
@@ -193,6 +207,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "50~200만원",
+    "price_detail": "스웨트셔츠 30~50만원대 / 아우터 80~200만원대",
+    "brand_type": "own",
     "category": "남성복",
     "sub_lines": [
       "Men",
@@ -203,7 +219,7 @@ const BRANDS = [
       "wool",
       "technical fabrics"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "⚠️ 오버사이즈 실루엣 복원 — 보관 시 늘어남 주의",
     "logo_url": "./assets/logos/svg/ss_juunj.svg",
     "logo_fallback": "initial",
     "notes": "정욱준 디자이너 브랜드",
@@ -219,6 +235,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "50~200만원",
+    "price_detail": "수트 80~180만원대 / 자켓 50~100만원대",
+    "brand_type": "own",
     "category": "남성복",
     "sub_lines": [
       "Raum",
@@ -229,7 +247,7 @@ const BRANDS = [
       "wool",
       "cashmere blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 고난도 테일러링 — 수트 형태 무너짐 주의",
     "logo_url": "./assets/logos/svg/ss_galaxy.svg",
     "logo_fallback": "initial",
     "notes": "1983 런칭, 한국 대표 남성복",
@@ -245,6 +263,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "40~150만원",
+    "price_detail": "코트 100~200만원대 / 블라우스 40~60만원대",
+    "brand_type": "own",
     "category": "여성복",
     "sub_lines": [
       "Main",
@@ -254,7 +274,7 @@ const BRANDS = [
       "silk",
       "wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 직선적인 실루엣 유지 — 스팀 시 원단 처짐 주의",
     "logo_url": "./assets/logos/svg/ss_kuho.svg",
     "logo_fallback": "initial",
     "notes": "한국 대표 여성복",
@@ -270,6 +290,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "B",
     "price_range": "20~80만원",
+    "price_detail": "코트 30~60만원대 / 재킷 20~40만원대",
+    "brand_type": "own",
     "category": "여성복",
     "sub_lines": [
       "Women Contemporary"
@@ -277,7 +299,7 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 가성비 소재 — 물세탁 가능 항목 확인 (케어라벨 참조)",
     "logo_url": "./assets/logos/ss_kuhoplus.png",
     "logo_fallback": "initial",
     "notes": "밀레니얼 세대 타겟 2019 런칭",
@@ -293,6 +315,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "B",
     "price_range": "15~60만원",
+    "price_detail": "피케 티셔츠 15~25만원대 / 아우터 40~80만원대",
+    "brand_type": "own",
     "category": "캐주얼",
     "sub_lines": [
       "Men",
@@ -306,7 +330,7 @@ const BRANDS = [
       "cotton",
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 클래식 트래디셔널 — 과도한 세탁 시 색빠짐 주의",
     "logo_url": "./assets/logos/ss_beanpole.png",
     "logo_fallback": "initial",
     "notes": "한국 대표 캐주얼, 6개 서브 라인",
@@ -322,6 +346,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "B",
     "price_range": "20~80만원",
+    "price_detail": "수트 40~80만원대 / 자켓 20~50만원대",
+    "brand_type": "own",
     "category": "남성복",
     "sub_lines": [
       "Classic",
@@ -331,7 +357,7 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 실용적 비즈니스 수트 — 잦은 마찰에 의한 광택 발생 주의",
     "logo_url": "./assets/logos/ss_rogatis.png",
     "logo_fallback": "initial",
     "notes": "1980 런칭, 스마트 수트 강점",
@@ -347,6 +373,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "40~150만원",
+    "price_detail": "원피스 30~50만원대 / 재킷 40~60만원대",
+    "brand_type": "own",
     "category": "여성복",
     "sub_lines": [
       "New Classic"
@@ -355,7 +383,7 @@ const BRANDS = [
       "wool",
       "silk"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 빈티지 아카이브 복각 — 특수 단추 및 장식 손상 주의",
     "logo_url": "./assets/logos/svg/ss_theaperture.svg",
     "logo_fallback": "initial",
     "notes": "뉴 클래식 컨셉",
@@ -371,6 +399,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "B",
     "price_range": "20~70만원",
+    "price_detail": "의류 20~50만원대 / 뷰티 5~15만원대",
+    "brand_type": "import",
     "category": "여성복",
     "sub_lines": [
       "Women"
@@ -378,7 +408,7 @@ const BRANDS = [
     "risk_materials": [
       "blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 클린 뷰티 & 라이프스타일 — 친환경 소재 세탁법 준수",
     "logo_url": "./assets/logos/ss_labelc.png",
     "logo_fallback": "initial",
     "notes": "",
@@ -394,6 +424,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "B",
     "price_range": "30~150만원",
+    "price_detail": "편집숍 입점 브랜드별 상이 (평균 30~80만원대)",
+    "brand_type": "import",
     "category": "편집숍",
     "sub_lines": [
       "Multi-brand Contemporary"
@@ -401,7 +433,7 @@ const BRANDS = [
     "risk_materials": [
       "varies"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "⚠️ 해외 수입 브랜드별 케어라벨 필수 확인",
     "logo_url": "./assets/logos/ss_beaker.png",
     "logo_fallback": "initial",
     "notes": "컨템포러리 편집숍",
@@ -417,6 +449,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "50~300만원",
+    "price_detail": "티셔츠 15~30만원대 / 굿즈 5~20만원대",
+    "brand_type": "import",
     "category": "편집숍",
     "sub_lines": [
       "Multi-brand Concept Store",
@@ -425,7 +459,7 @@ const BRANDS = [
     "risk_materials": [
       "varies"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "⚠️ 전용 로고 프린트 및 특수 패키징 — 전문 세탁 권장",
     "logo_url": "./assets/logos/svg/ss_10corsocomo.svg",
     "logo_fallback": "initial",
     "notes": "밀라노 본점, 청담동 위치",
@@ -441,6 +475,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "30~100만원",
+    "price_detail": "데님 30~50만원대 / 티셔츠 15~25만원대",
+    "brand_type": "import",
     "category": "캐주얼",
     "sub_lines": [
       "Men",
@@ -451,7 +487,7 @@ const BRANDS = [
       "denim",
       "leather"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "⚠️ 프리미엄 데님 — 이염 방지를 위한 단독 세탁 권장",
     "logo_url": "./assets/logos/ss_ragbone.png",
     "logo_fallback": "clearbit",
     "notes": "",
@@ -467,6 +503,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "40~120만원",
+    "price_detail": "팬츠 40~60만원대 / 아우터 80~150만원대",
+    "brand_type": "import",
     "category": "캐주얼",
     "sub_lines": [
       "Women",
@@ -476,7 +514,7 @@ const BRANDS = [
       "wool",
       "cotton"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "⚠️ 고밀도 면/울 소재 — 주름 및 수축 주의 (전문 세탁)",
     "logo_url": "./assets/logos/ss_studionicholson.png",
     "logo_fallback": "initial",
     "notes": "",
@@ -492,6 +530,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "B",
     "price_range": "30~100만원",
+    "price_detail": "수트 60~120만원대 / 셔츠 10~20만원대",
+    "brand_type": "license",
     "category": "남성복",
     "sub_lines": [
       "Suits",
@@ -502,7 +542,7 @@ const BRANDS = [
     "risk_materials": [
       "wool"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 나폴리탄 테일러링 — 어깨 패드 및 심지 변형 주의",
     "logo_url": "./assets/logos/ss_suitsupply.png",
     "logo_fallback": "clearbit",
     "notes": "",
@@ -518,6 +558,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "30~100만원",
+    "price_detail": "팬츠 40~60만원대 / 니트 40~80만원대",
+    "brand_type": "import",
     "category": "남성복",
     "sub_lines": [
       "Incotex",
@@ -529,7 +571,7 @@ const BRANDS = [
       "cashmere blend",
       "fine cotton"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "⚠️ 이탈리아 팬츠 거장 — 가먼트 다잉 물빠짐 주의",
     "logo_url": "./assets/logos/svg/ss_slowear.svg",
     "logo_fallback": "initial",
     "notes": "",
@@ -545,6 +587,8 @@ const BRANDS = [
     "parent_company": "삼성물산 패션부문",
     "grade": "A",
     "price_range": "30~100만원",
+    "price_detail": "팬츠 30~50만원대 / 재킷 60~100만원대",
+    "brand_type": "import",
     "category": "캐주얼",
     "sub_lines": [
       "Men",
@@ -555,7 +599,7 @@ const BRANDS = [
       "nylon",
       "cotton"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 뉴욕 심플리시티 — 스트레치 원단 탄력 저하 주의",
     "logo_url": "./assets/logos/svg/ss_aspesi.svg",
     "logo_fallback": "initial",
     "notes": "",
@@ -579,14 +623,16 @@ const BRANDS = [
       "silk",
       "wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/ss_planc.svg",
     "logo_fallback": "initial",
     "notes": "마르니 창립자 딸 캐롤리나 카스틸리오니",
     "chosung": "ㅍㄹㅆ",
     "search_keywords": "플랜씨plancㅍㄹㅆ삼성물산패션부문womenrtw 플랜씨 plan c ㅍㄹㅆ 삼성물산 패션부문 women rtw",
     "shop_url": "https://www.ssfshop.com/search?keyword=PLAN%20C",
-    "logo_svg": "./assets/logos/svg/ss_planc.svg"
+    "logo_svg": "./assets/logos/svg/ss_planc.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 50~150만원대 형성"
   },
   {
     "id": "ss_aliceolivia",
@@ -605,14 +651,16 @@ const BRANDS = [
       "silk",
       "sequins"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/ss_aliceolivia.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㄹㅅㅇㅇㄹㅂㅇ",
     "search_keywords": "앨리스앤올리비아alice+oliviaㅇㄹㅅㅇㅇㄹㅂㅇ삼성물산패션부문dressestopsouterwear 앨리스앤올리비아 alice + olivia ㅇㄹㅅㅇㅇㄹㅂㅇ 삼성물산 패션부문 dresses tops outerwear",
     "shop_url": "https://www.ssfshop.com/search?keyword=Alice%20%2B%20Olivia",
-    "logo_svg": "./assets/logos/svg/ss_aliceolivia.svg"
+    "logo_svg": "./assets/logos/svg/ss_aliceolivia.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "ss_ami",
@@ -632,14 +680,16 @@ const BRANDS = [
       "wool",
       "cashmere blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/ss_ami.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㅁ",
     "search_keywords": "아미amiㅇㅁ삼성물산패션부문menwomenaccessoriesamidecoeur 아미 ami ㅇㅁ 삼성물산 패션부문 men women accessories ami de coeur",
     "shop_url": "https://www.ssfshop.com/search?keyword=AMI",
-    "logo_svg": "./assets/logos/svg/ss_ami.svg"
+    "logo_svg": "./assets/logos/svg/ss_ami.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 30~120만원대 형성"
   },
   {
     "id": "ss_maisonkitsuné",
@@ -658,14 +708,16 @@ const BRANDS = [
       "cotton",
       "wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/ss_maisonkitsuné.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅁㅈㅋㅊㄴ",
     "search_keywords": "메종키츠네maisonkitsunéㅁㅈㅋㅊㄴ삼성물산패션부문menwomencafékitsuné 메종키츠네 maison kitsuné ㅁㅈㅋㅊㄴ 삼성물산 패션부문 men women café kitsuné",
     "shop_url": "https://www.ssfshop.com/search?keyword=Maison%20Kitsun%C3%A9",
-    "logo_svg": "./assets/logos/svg/ss_maisonkitsuné.svg"
+    "logo_svg": "./assets/logos/svg/ss_maisonkitsuné.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "ss_theory",
@@ -683,14 +735,16 @@ const BRANDS = [
       "wool blend",
       "stretch"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/ss_theory.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄸㅇㄹ",
     "search_keywords": "띠어리theoryㄸㅇㄹ삼성물산패션부문menwomen 띠어리 theory ㄸㅇㄹ 삼성물산 패션부문 men women",
     "shop_url": "https://www.ssfshop.com/search?keyword=Theory",
-    "logo_svg": "./assets/logos/svg/ss_theory.svg"
+    "logo_svg": "./assets/logos/svg/ss_theory.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "ss_ganni",
@@ -709,14 +763,16 @@ const BRANDS = [
       "organic cotton",
       "recycled"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/ss_ganni.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄱㄴ",
     "search_keywords": "가니ganniㄱㄴ삼성물산패션부문womenaccessoriesdenim 가니 ganni ㄱㄴ 삼성물산 패션부문 women accessories denim",
     "shop_url": "https://www.ssfshop.com/search?keyword=GANNI",
-    "logo_svg": "./assets/logos/svg/ss_ganni.svg"
+    "logo_svg": "./assets/logos/svg/ss_ganni.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "ss_8seconds",
@@ -742,7 +798,9 @@ const BRANDS = [
     "chosung": "ㅇㅇㅅㅋㅈ",
     "search_keywords": "에잇세컨즈8secondsㅇㅇㅅㅋㅈ삼성물산패션부문menwomenkids 에잇세컨즈 8seconds ㅇㅇㅅㅋㅈ 삼성물산 패션부문 men women kids",
     "shop_url": "https://www.ssfshop.com/search?keyword=8seconds",
-    "logo_svg": "./assets/logos/svg/ss_8seconds.svg"
+    "logo_svg": "./assets/logos/svg/ss_8seconds.svg",
+    "brand_type": "own",
+    "price_detail": "SPA 주력 제품군 2~8만원대 형성"
   },
   {
     "id": "ss_rapido",
@@ -766,7 +824,9 @@ const BRANDS = [
     "chosung": "ㄹㅍㄷ",
     "search_keywords": "라피도rapidoㄹㅍㄷ삼성물산패션부문sports 라피도 rapido ㄹㅍㄷ 삼성물산 패션부문 sports",
     "shop_url": "https://www.ssfshop.com/search?keyword=RAPIDO",
-    "logo_svg": "./assets/logos/svg/ss_rapido.svg"
+    "logo_svg": "./assets/logos/svg/ss_rapido.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 5~20만원대 형성"
   },
   {
     "id": "ss_heartist",
@@ -789,7 +849,9 @@ const BRANDS = [
     "chosung": "ㅎㅌㅅㅌ",
     "search_keywords": "하티스트heartistㅎㅌㅅㅌ삼성물산패션부문inclusivefashion 하티스트 heartist ㅎㅌㅅㅌ 삼성물산 패션부문 inclusive fashion",
     "shop_url": "https://www.ssfshop.com/search?keyword=HEARTIST",
-    "logo_svg": "./assets/logos/svg/ss_heartist.svg"
+    "logo_svg": "./assets/logos/svg/ss_heartist.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "hs_time",
@@ -809,14 +871,16 @@ const BRANDS = [
       "silk",
       "premium wool"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/hs_time.svg",
     "logo_fallback": "initial",
     "notes": "Futuristic Modernity, 26년 부동 마니아층",
     "chosung": "ㅌㅇ",
     "search_keywords": "타임timeㅌㅇ한섬timeeditionopera 타임 time ㅌㅇ 한섬 time edition opera",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=TIME",
-    "logo_svg": "./assets/logos/svg/hs_time.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=TIME",
+    "logo_svg": "./assets/logos/svg/hs_time.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 80~300만원대 형성"
   },
   {
     "id": "hs_mine",
@@ -836,14 +900,16 @@ const BRANDS = [
       "lace",
       "cashmere"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/hs_mine.svg",
     "logo_fallback": "initial",
     "notes": "1988 런칭, 국내 최초 캐릭터 브랜드",
     "chosung": "ㅁㅇ",
     "search_keywords": "마인mineㅁㅇ한섬maincodeminefacet 마인 mine ㅁㅇ 한섬 main code mine facet",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=MINE",
-    "logo_svg": "./assets/logos/svg/hs_mine.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=MINE",
+    "logo_svg": "./assets/logos/svg/hs_mine.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 80~250만원대 형성"
   },
   {
     "id": "hs_thecashmere",
@@ -862,14 +928,16 @@ const BRANDS = [
       "cashmere 70%+",
       "Italian yarn"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/hs_thecashmere.svg",
     "logo_fallback": "initial",
     "notes": "이태리/스코틀랜드 캐시미어 원사 70% 이상",
     "chosung": "ㄷㅋㅅㅁㅇ",
     "search_keywords": "더캐시미어thecashmereㄷㅋㅅㅁㅇ한섬cashmereessentialshometravel 더캐시미어 the cashmere ㄷㅋㅅㅁㅇ 한섬 cashmere essentials home travel",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=the%20CASHMERE",
-    "logo_svg": "./assets/logos/svg/hs_thecashmere.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=the%20CASHMERE",
+    "logo_svg": "./assets/logos/svg/hs_thecashmere.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 50~200만원대 형성"
   },
   {
     "id": "hs_lanvin",
@@ -889,14 +957,16 @@ const BRANDS = [
       "lace",
       "embroidery"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/hs_lanvin.svg",
     "logo_fallback": "clearbit",
     "notes": "1889 창립, 프렌치 꾸띄르",
     "chosung": "ㄹㅂ",
     "search_keywords": "랑방lanvinㄹㅂ한섬parisrtwaccessorieshomme 랑방 lanvin ㄹㅂ 한섬 paris rtw accessories homme",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=LANVIN",
-    "logo_svg": "./assets/logos/svg/hs_lanvin.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=LANVIN",
+    "logo_svg": "./assets/logos/svg/hs_lanvin.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 100~500만원대 형성"
   },
   {
     "id": "hs_lanvincollection",
@@ -913,14 +983,16 @@ const BRANDS = [
       "silk blend",
       "wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_lanvincollection.svg",
     "logo_fallback": "initial",
     "notes": "한섬 전개 라이선스 브랜드",
     "chosung": "ㄹㅂㅋㄹㅅ",
     "search_keywords": "랑방컬렉션lanvincollectionㄹㅂㅋㄹㅅ한섬womenrtw(license) 랑방컬렉션 lanvin collection ㄹㅂㅋㄹㅅ 한섬 women rtw (license)",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=LANVIN%20COLLECTION",
-    "logo_svg": "./assets/logos/svg/hs_lanvincollection.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=LANVIN%20COLLECTION",
+    "logo_svg": "./assets/logos/svg/hs_lanvincollection.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 40~150만원대 형성"
   },
   {
     "id": "hs_bally",
@@ -939,14 +1011,16 @@ const BRANDS = [
       "premium leather",
       "suede"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/hs_bally.png",
     "logo_fallback": "clearbit",
     "notes": "1851 스위스, 최고급 가죽",
     "chosung": "ㅂㄹ",
     "search_keywords": "발리ballyㅂㄹ한섬leathergoodsrtwshoes 발리 bally ㅂㄹ 한섬 leather goods rtw shoes",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=BALLY",
-    "logo_svg": "./assets/logos/svg/hs_bally.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=BALLY",
+    "logo_svg": "./assets/logos/svg/hs_bally.svg",
+    "brand_type": "import",
+    "price_detail": "액세서리 주력 제품군 80~300만원대 형성"
   },
   {
     "id": "hs_canali",
@@ -967,14 +1041,16 @@ const BRANDS = [
       "silk",
       "super wool"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/hs_canali.svg",
     "logo_fallback": "clearbit",
     "notes": "100% Made in Italy, 전 세계 100개 부티크",
     "chosung": "ㄲㄴㄹ",
     "search_keywords": "까날리canaliㄲㄴㄹ한섬sumisura1934exclusivekei 까날리 canali ㄲㄴㄹ 한섬 su misura 1934 exclusive kei",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=CANALI",
-    "logo_svg": "./assets/logos/svg/hs_canali.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=CANALI",
+    "logo_svg": "./assets/logos/svg/hs_canali.svg",
+    "brand_type": "import",
+    "price_detail": "남성복 주력 제품군 100~400만원대 형성"
   },
   {
     "id": "hs_rochas",
@@ -992,14 +1068,16 @@ const BRANDS = [
       "silk",
       "lace"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/hs_rochas.png",
     "logo_fallback": "clearbit",
     "notes": "1925 파리, 글래머러스 & 실용적",
     "chosung": "ㄹㅅㅅ",
     "search_keywords": "로샤스rochasㄹㅅㅅ한섬rtwaccessories 로샤스 rochas ㄹㅅㅅ 한섬 rtw accessories",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=ROCHAS",
-    "logo_svg": "./assets/logos/svg/hs_rochas.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=ROCHAS",
+    "logo_svg": "./assets/logos/svg/hs_rochas.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 50~200만원대 형성"
   },
   {
     "id": "hs_31philliplim",
@@ -1018,14 +1096,16 @@ const BRANDS = [
       "leather",
       "silk"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_31philliplim.svg",
     "logo_fallback": "clearbit",
     "notes": "미니멀·클래식·모던 경계",
     "chosung": "ㅍㄹㄹ",
     "search_keywords": "필립림3.1philliplimㅍㄹㄹ한섬womenrtwmenbags 필립림 3.1 phillip lim ㅍㄹㄹ 한섬 women rtw men bags",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=3.1%20Phillip%20Lim",
-    "logo_svg": "./assets/logos/svg/hs_31philliplim.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=3.1%20Phillip%20Lim",
+    "logo_svg": "./assets/logos/svg/hs_31philliplim.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 40~150만원대 형성"
   },
   {
     "id": "hs_calvinklein",
@@ -1046,14 +1126,16 @@ const BRANDS = [
       "denim",
       "cotton blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/hs_calvinklein.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅋㅂㅋㄹㅇ",
     "search_keywords": "캘빈클라인calvinkleinㅋㅂㅋㄹㅇ한섬ckjeansunderwearsporthome 캘빈클라인 calvin klein ㅋㅂㅋㄹㅇ 한섬 ck jeans underwear sport home",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=CALVIN%20KLEIN",
-    "logo_svg": "./assets/logos/svg/hs_calvinklein.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=CALVIN%20KLEIN",
+    "logo_svg": "./assets/logos/svg/hs_calvinklein.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "hs_dkny",
@@ -1073,14 +1155,16 @@ const BRANDS = [
       "wool blend",
       "nylon"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_dkny.svg",
     "logo_fallback": "clearbit",
     "notes": "세계 25개국 240개 스토어",
     "chosung": "ㄷㅋㅇㅇㅇㅇ",
     "search_keywords": "디케이엔와이dknyㄷㅋㅇㅇㅇㅇ한섬womenmenactivebags 디케이엔와이 dkny ㄷㅋㅇㅇㅇㅇ 한섬 women men active bags",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=DKNY",
-    "logo_svg": "./assets/logos/svg/hs_dkny.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=DKNY",
+    "logo_svg": "./assets/logos/svg/hs_dkny.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "hs_clubmonaco",
@@ -1098,14 +1182,16 @@ const BRANDS = [
       "cashmere blend",
       "silk blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_clubmonaco.svg",
     "logo_fallback": "clearbit",
     "notes": "1985 뉴욕 컨템포러리",
     "chosung": "ㅋㄹㅁㄴㅋ",
     "search_keywords": "클럽모나코clubmonacoㅋㄹㅁㄴㅋ한섬menwomen 클럽모나코 club monaco ㅋㄹㅁㄴㅋ 한섬 men women",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=CLUB%20MONACO",
-    "logo_svg": "./assets/logos/svg/hs_clubmonaco.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=CLUB%20MONACO",
+    "logo_svg": "./assets/logos/svg/hs_clubmonaco.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "hs_tommyhilfiger",
@@ -1126,14 +1212,16 @@ const BRANDS = [
       "cotton",
       "denim"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_tommyhilfiger.svg",
     "logo_fallback": "clearbit",
     "notes": "65개국 900개 스토어",
     "chosung": "ㅌㅁㅎㅍㄱ",
     "search_keywords": "타미힐피거tommyhilfigerㅌㅁㅎㅍㄱ한섬menwomenkidsdenimsport 타미힐피거 tommy hilfiger ㅌㅁㅎㅍㄱ 한섬 men women kids denim sport",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=TOMMY%20HILFIGER",
-    "logo_svg": "./assets/logos/svg/hs_tommyhilfiger.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=TOMMY%20HILFIGER",
+    "logo_svg": "./assets/logos/svg/hs_tommyhilfiger.svg",
+    "brand_type": "license",
+    "price_detail": "캐주얼 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "hs_tommyjeans",
@@ -1158,8 +1246,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅌㅁㅈㅅ",
     "search_keywords": "타미진스tommyjeansㅌㅁㅈㅅ한섬denimmenwomen 타미진스 tommy jeans ㅌㅁㅈㅅ 한섬 denim men women",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=TOMMY%20JEANS",
-    "logo_svg": "./assets/logos/svg/hs_tommyjeans.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=TOMMY%20JEANS",
+    "logo_svg": "./assets/logos/svg/hs_tommyjeans.svg",
+    "brand_type": "license",
+    "price_detail": "캐주얼 주력 제품군 8~25만원대 형성"
   },
   {
     "id": "hs_americaneagle",
@@ -1184,8 +1274,10 @@ const BRANDS = [
     "notes": "17개국 100개+ 스토어",
     "chosung": "ㅇㅁㄹㅋㅇㄱ",
     "search_keywords": "아메리칸이글americaneagleㅇㅁㄹㅋㅇㄱ한섬menwomenaerie 아메리칸이글 american eagle ㅇㅁㄹㅋㅇㄱ 한섬 men women aerie",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=AMERICAN%20EAGLE",
-    "logo_svg": "./assets/logos/svg/hs_americaneagle.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=AMERICAN%20EAGLE",
+    "logo_svg": "./assets/logos/svg/hs_americaneagle.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "hs_system",
@@ -1203,14 +1295,16 @@ const BRANDS = [
       "wool blend",
       "technical fabrics"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/hs_system.png",
     "logo_fallback": "initial",
     "notes": "Mix Match Layer 컨셉",
     "chosung": "ㅅㅅㅌ",
     "search_keywords": "시스템systemㅅㅅㅌ한섬womenatelier 시스템 system ㅅㅅㅌ 한섬 women atelier",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=SYSTEM",
-    "logo_svg": "./assets/logos/svg/hs_system.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=SYSTEM",
+    "logo_svg": "./assets/logos/svg/hs_system.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 25~80만원대 형성"
   },
   {
     "id": "hs_systemhomme",
@@ -1228,14 +1322,16 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/hs_systemhomme.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅅㅅㅌㅇㅁ",
     "search_keywords": "시스템옴므systemhommeㅅㅅㅌㅇㅁ한섬menslimsuitscasual 시스템옴므 system homme ㅅㅅㅌㅇㅁ 한섬 men slim suits casual",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=SYSTEM%20HOMME",
-    "logo_svg": "./assets/logos/svg/hs_systemhomme.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=SYSTEM%20HOMME",
+    "logo_svg": "./assets/logos/svg/hs_systemhomme.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 25~80만원대 형성"
   },
   {
     "id": "hs_sjsj",
@@ -1251,14 +1347,16 @@ const BRANDS = [
     "risk_materials": [
       "cotton blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/hs_sjsj.png",
     "logo_fallback": "initial",
     "notes": "1997 런칭, 아트적 감성",
     "chosung": "ㅇㅅㅈㅇㅇㅅㅈㅇ",
     "search_keywords": "에스제이에스제이sjsjㅇㅅㅈㅇㅇㅅㅈㅇ한섬womenartisticcasual 에스제이에스제이 sjsj ㅇㅅㅈㅇㅇㅅㅈㅇ 한섬 women artistic casual",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=SJSJ",
-    "logo_svg": "./assets/logos/svg/hs_sjsj.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=SJSJ",
+    "logo_svg": "./assets/logos/svg/hs_sjsj.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "hs_sjyp",
@@ -1275,14 +1373,16 @@ const BRANDS = [
     "risk_materials": [
       "denim"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/hs_sjyp.svg",
     "logo_fallback": "initial",
     "notes": "뉴 컨템포러리 데님 레이블",
     "chosung": "ㅇㅅㅈㅇㅇㅇㅍ",
     "search_keywords": "에스제이와이피sjypㅇㅅㅈㅇㅇㅇㅍ한섬denimcontemporary 에스제이와이피 sjyp ㅇㅅㅈㅇㅇㅇㅍ 한섬 denim contemporary",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=SJYP",
-    "logo_svg": "./assets/logos/svg/hs_sjyp.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=SJYP",
+    "logo_svg": "./assets/logos/svg/hs_sjyp.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 15~40만원대 형성"
   },
   {
     "id": "hs_décke",
@@ -1299,14 +1399,16 @@ const BRANDS = [
     "risk_materials": [
       "premium leather"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_décke.svg",
     "logo_fallback": "initial",
     "notes": "Alternative Luxury",
     "chosung": "ㄷㅋ",
     "search_keywords": "데케déckeㄷㅋ한섬handbagsjewelry 데케 décke ㄷㅋ 한섬 handbags jewelry",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=D%C3%89CKE",
-    "logo_svg": "./assets/logos/svg/hs_décke.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=D%C3%89CKE",
+    "logo_svg": "./assets/logos/svg/hs_décke.svg",
+    "brand_type": "license",
+    "price_detail": "액세서리 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "hs_lättbyt",
@@ -1322,14 +1424,16 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/hs_lättbyt.svg",
     "logo_fallback": "initial",
     "notes": "2016 런칭",
     "chosung": "ㄹㅌㅂㅇㅌ",
     "search_keywords": "래트바이티lättbytㄹㅌㅂㅇㅌ한섬womenpracticalluxe 래트바이티 lätt by t ㄹㅌㅂㅇㅌ 한섬 women practical luxe",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=L%C3%84TT%20BY%20T",
-    "logo_svg": "./assets/logos/svg/hs_lättbyt.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=L%C3%84TT%20BY%20T",
+    "logo_svg": "./assets/logos/svg/hs_lättbyt.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "hs_obzéé",
@@ -1347,14 +1451,16 @@ const BRANDS = [
       "silk",
       "wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_obzéé.svg",
     "logo_fallback": "initial",
     "notes": "1993 런칭, 중국 진출 성공",
     "chosung": "ㅇㅂㅈ",
     "search_keywords": "오브제obzééㅇㅂㅈ한섬womenluxurychina 오브제 obzéé ㅇㅂㅈ 한섬 women luxury china",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=OBZ%C3%89%C3%89",
-    "logo_svg": "./assets/logos/svg/hs_obzéé.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=OBZ%C3%89%C3%89",
+    "logo_svg": "./assets/logos/svg/hs_obzéé.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 40~120만원대 형성"
   },
   {
     "id": "hs_o'2nd",
@@ -1371,14 +1477,16 @@ const BRANDS = [
     "risk_materials": [
       "cotton blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/hs_o'2nd.svg",
     "logo_fallback": "initial",
     "notes": "Pop Boutique 컨셉, 중국 진출",
     "chosung": "ㅇㅈㅅㅋ",
     "search_keywords": "오즈세컨o'2ndㅇㅈㅅㅋ한섬womencasualartistcollab 오즈세컨 o'2nd ㅇㅈㅅㅋ 한섬 women casual artist collab",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=O%272nd",
-    "logo_svg": "./assets/logos/svg/hs_o'2nd.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=O'2nd",
+    "logo_svg": "./assets/logos/svg/hs_o'2nd.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "hs_2ndfloor",
@@ -1401,8 +1509,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅅㅋㅍㄹㅇ",
     "search_keywords": "세컨플로어2ndfloorㅅㅋㅍㄹㅇ한섬womencontemporary 세컨플로어 2nd floor ㅅㅋㅍㄹㅇ 한섬 women contemporary",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=2nd%20floor",
-    "logo_svg": "./assets/logos/svg/hs_2ndfloor.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=2nd%20floor",
+    "logo_svg": "./assets/logos/svg/hs_2ndfloor.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 8~25만원대 형성"
   },
   {
     "id": "hs_rougelounge",
@@ -1420,14 +1530,16 @@ const BRANDS = [
       "leather",
       "hardware"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/hs_rougelounge.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄹㅈㅇㄹㅇㅈ",
     "search_keywords": "루즈앤라운지rouge&loungeㄹㅈㅇㄹㅇㅈ한섬bagsaccessories 루즈앤라운지 rouge&lounge ㄹㅈㅇㄹㅇㅈ 한섬 bags accessories",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=rouge%26lounge",
-    "logo_svg": "./assets/logos/svg/hs_rougelounge.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=rouge%26lounge",
+    "logo_svg": "./assets/logos/svg/hs_rougelounge.svg",
+    "brand_type": "own",
+    "price_detail": "액세서리 주력 제품군 15~40만원대 형성"
   },
   {
     "id": "hs_timehomme",
@@ -1446,14 +1558,16 @@ const BRANDS = [
       "cashmere blend",
       "premium wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_timehomme.svg",
     "logo_fallback": "initial",
     "notes": "2000 런칭, Soft Luxury 표방",
     "chosung": "ㅌㅇㅇㅁ",
     "search_keywords": "타임옴므timehommeㅌㅇㅇㅁ한섬classicformalmoderncasualcashmere 타임옴므 time homme ㅌㅇㅇㅁ 한섬 classic formal modern casual cashmere",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=TIME%20HOMME",
-    "logo_svg": "./assets/logos/svg/hs_timehomme.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=TIME%20HOMME",
+    "logo_svg": "./assets/logos/svg/hs_timehomme.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 40~150만원대 형성"
   },
   {
     "id": "hs_mue",
@@ -1469,14 +1583,16 @@ const BRANDS = [
     "risk_materials": [
       "varies by brand"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/hs_mue.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅁ",
     "search_keywords": "뮤mueㅁ한섬gallery-typemulti-brand 뮤 mue ㅁ 한섬 gallery-type multi-brand",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=MUE",
-    "logo_svg": "./assets/logos/svg/hs_mue.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=MUE",
+    "logo_svg": "./assets/logos/svg/hs_mue.svg",
+    "brand_type": "own",
+    "price_detail": "편집숍 주력 제품군 50~200만원대 형성"
   },
   {
     "id": "hs_tomgreyhound",
@@ -1493,14 +1609,16 @@ const BRANDS = [
     "risk_materials": [
       "varies"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/hs_tomgreyhound.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅌㄱㄹㅇㅎㅇㄷ",
     "search_keywords": "톰그레이하운드tomgreyhoundㅌㄱㄹㅇㅎㅇㄷ한섬projectmulti-brandpb 톰그레이하운드 tom greyhound ㅌㄱㄹㅇㅎㅇㄷ 한섬 project multi-brand pb",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=TOM%20GREYHOUND",
-    "logo_svg": "./assets/logos/svg/hs_tomgreyhound.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=TOM%20GREYHOUND",
+    "logo_svg": "./assets/logos/svg/hs_tomgreyhound.svg",
+    "brand_type": "own",
+    "price_detail": "편집숍 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "hs_fourm",
@@ -1519,14 +1637,16 @@ const BRANDS = [
     "risk_materials": [
       "varies"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/hs_fourm.png",
     "logo_fallback": "initial",
     "notes": "현대백화점 전용 편집숍",
     "chosung": "ㅍㄹ",
     "search_keywords": "포름fourmㅍㄹ한섬1/4studio1/4atelier1/4men'slounge1/4thestore 포름 fourm ㅍㄹ 한섬 1/4 studio 1/4 atelier 1/4 men's lounge 1/4 the store",
-    "shop_url": "https://www.thehandsome.com/ko/s/searchResult?query=FOURM",
-    "logo_svg": "./assets/logos/svg/hs_fourm.svg"
+    "shop_url": "https://www.thehandsome.com/ko/search?query=FOURM",
+    "logo_svg": "./assets/logos/svg/hs_fourm.svg",
+    "brand_type": "own",
+    "price_detail": "편집숍 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "lf_maestro",
@@ -1545,14 +1665,16 @@ const BRANDS = [
       "wool",
       "cashmere blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/lf_maestro.png",
     "logo_fallback": "initial",
     "notes": "혁신적 패턴의 신사복",
     "chosung": "ㅁㅇㅅㅌㄹ",
     "search_keywords": "마에스트로maestroㅁㅇㅅㅌㄹlfsuitcasualmtm 마에스트로 maestro ㅁㅇㅅㅌㄹ lf suit casual mtm",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=MAESTRO",
-    "logo_svg": "./assets/logos/svg/lf_maestro.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=MAESTRO",
+    "logo_svg": "./assets/logos/svg/lf_maestro.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 40~150만원대 형성"
   },
   {
     "id": "lf_daks",
@@ -1572,14 +1694,16 @@ const BRANDS = [
       "wool",
       "cashmere blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/lf_daks.png",
     "logo_fallback": "clearbit",
     "notes": "브리티시 정통 트래디셔널, 1894",
     "chosung": "ㄷㅅ",
     "search_keywords": "닥스daksㄷㅅlflondongolfkidsaccessories 닥스 daks ㄷㅅ lf london golf kids accessories",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=DAKS",
-    "logo_svg": "./assets/logos/svg/lf_daks.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=DAKS",
+    "logo_svg": "./assets/logos/svg/lf_daks.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 30~120만원대 형성"
   },
   {
     "id": "lf_hazzys",
@@ -1600,14 +1724,16 @@ const BRANDS = [
       "cotton",
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/lf_hazzys.svg",
     "logo_fallback": "initial",
     "notes": "모던 트래디셔널 캐주얼",
     "chosung": "ㅎㅈㅅ",
     "search_keywords": "헤지스hazzysㅎㅈㅅlfmenladiesgolfkidsaccessories 헤지스 hazzys ㅎㅈㅅ lf men ladies golf kids accessories",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=HAZZYS",
-    "logo_svg": "./assets/logos/svg/lf_hazzys.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=HAZZYS",
+    "logo_svg": "./assets/logos/svg/lf_hazzys.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "lf_jillstuartnewyork",
@@ -1626,14 +1752,16 @@ const BRANDS = [
       "silk blend",
       "lace"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/lf_jillstuartnewyork.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅈㅅㅌㅇㅌㄴㅇ",
     "search_keywords": "질스튜어트뉴욕jillstuartnewyorkㅈㅅㅌㅇㅌㄴㅇlfwomenaccessoriessport 질스튜어트뉴욕 jillstuart new york ㅈㅅㅌㅇㅌㄴㅇ lf women accessories sport",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=JILLSTUART%20NEW%20YORK",
-    "logo_svg": "./assets/logos/svg/lf_jillstuartnewyork.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=JILLSTUART%20NEW%20YORK",
+    "logo_svg": "./assets/logos/svg/lf_jillstuartnewyork.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "lf_atcorner",
@@ -1649,14 +1777,16 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/lf_atcorner.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅇㅌㅋㄴ",
     "search_keywords": "에이티코너a.t.cornerㅇㅇㅌㅋㄴlfwomencontemporary 에이티코너 a.t.corner ㅇㅇㅌㅋㄴ lf women contemporary",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=A.T.CORNER",
-    "logo_svg": "./assets/logos/svg/lf_atcorner.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=A.T.CORNER",
+    "logo_svg": "./assets/logos/svg/lf_atcorner.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "lf_vanessabruno",
@@ -1675,14 +1805,16 @@ const BRANDS = [
       "silk",
       "cotton"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/lf_vanessabruno.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅂㄴㅅㅂㄹㄴ",
     "search_keywords": "바네사브루노vanessabrunoㅂㄴㅅㅂㄹㄴlfmainathe 바네사브루노 vanessa bruno ㅂㄴㅅㅂㄹㄴ lf main athe",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=VANESSA%20BRUNO",
-    "logo_svg": "./assets/logos/svg/lf_vanessabruno.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=VANESSA%20BRUNO",
+    "logo_svg": "./assets/logos/svg/lf_vanessabruno.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "lf_athevanessabruno",
@@ -1698,14 +1830,16 @@ const BRANDS = [
     "risk_materials": [
       "cotton blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/lf_athevanessabruno.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄸㅂㄴㅅㅂㄹㄴ",
     "search_keywords": "아떼바네사브루노athevanessabrunoㅇㄸㅂㄴㅅㅂㄹㄴlfyoungcontemporary 아떼바네사브루노 athe vanessa bruno ㅇㄸㅂㄴㅅㅂㄹㄴ lf young contemporary",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=athe%20VANESSA%20BRUNO",
-    "logo_svg": "./assets/logos/svg/lf_athevanessabruno.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=athe%20VANESSA%20BRUNO",
+    "logo_svg": "./assets/logos/svg/lf_athevanessabruno.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 15~40만원대 형성"
   },
   {
     "id": "lf_isabelmarant",
@@ -1724,14 +1858,16 @@ const BRANDS = [
       "leather",
       "suede"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/lf_isabelmarant.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㅈㅂㅁㄹ",
     "search_keywords": "이자벨마랑isabelmarantㅇㅈㅂㅁㄹlfmainétoile 이자벨마랑 isabel marant ㅇㅈㅂㅁㄹ lf main étoile",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=Isabel%20Marant",
-    "logo_svg": "./assets/logos/svg/lf_isabelmarant.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=Isabel%20Marant",
+    "logo_svg": "./assets/logos/svg/lf_isabelmarant.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 50~250만원대 형성"
   },
   {
     "id": "lf_maxmara",
@@ -1752,14 +1888,16 @@ const BRANDS = [
       "camel hair",
       "virgin wool"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/lf_maxmara.png",
     "logo_fallback": "clearbit",
     "notes": "101801 아이콘 코트",
     "chosung": "ㅁㅅㅁㄹ",
     "search_keywords": "막스마라maxmaraㅁㅅㅁㄹlfmainweekendsportmaxsmaxmara 막스마라 max mara ㅁㅅㅁㄹ lf main weekend sportmax s max mara",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=Max%20Mara",
-    "logo_svg": "./assets/logos/svg/lf_maxmara.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=Max%20Mara",
+    "logo_svg": "./assets/logos/svg/lf_maxmara.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 80~400만원대 형성"
   },
   {
     "id": "lf_joseph",
@@ -1777,14 +1915,16 @@ const BRANDS = [
       "cashmere",
       "merino"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/lf_joseph.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅅ",
     "search_keywords": "조셉josephㅈㅅlfwomenrtwknitwear 조셉 joseph ㅈㅅ lf women rtw knitwear",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=JOSEPH",
-    "logo_svg": "./assets/logos/svg/lf_joseph.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=JOSEPH",
+    "logo_svg": "./assets/logos/svg/lf_joseph.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "lf_vince",
@@ -1803,14 +1943,16 @@ const BRANDS = [
       "silk",
       "leather"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/lf_vince.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅂㅅ",
     "search_keywords": "빈스vinceㅂㅅlfwomenmen 빈스 vince ㅂㅅ lf women men",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=VINCE",
-    "logo_svg": "./assets/logos/svg/lf_vince.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=VINCE",
+    "logo_svg": "./assets/logos/svg/lf_vince.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "lf_leonard",
@@ -1828,14 +1970,16 @@ const BRANDS = [
       "silk jersey",
       "print"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/lf_leonard.png",
     "logo_fallback": "initial",
     "notes": "실크 저지 프린트 전문",
     "chosung": "ㄹㅇㄴㄷ",
     "search_keywords": "레오나드leonardㄹㅇㄴㄷlfparissport 레오나드 leonard ㄹㅇㄴㄷ lf paris sport",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=LEONARD",
-    "logo_svg": "./assets/logos/svg/lf_leonard.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=LEONARD",
+    "logo_svg": "./assets/logos/svg/lf_leonard.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 30~120만원대 형성"
   },
   {
     "id": "lf_allegri",
@@ -1853,14 +1997,16 @@ const BRANDS = [
       "technical fabrics",
       "cashmere blend"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/lf_allegri.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄹㄱㄹ",
     "search_keywords": "알레그리allegriㅇㄹㄱㄹlfouterweartechnical 알레그리 allegri ㅇㄹㄱㄹ lf outerwear technical",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=ALLEGRI",
-    "logo_svg": "./assets/logos/svg/lf_allegri.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=ALLEGRI",
+    "logo_svg": "./assets/logos/svg/lf_allegri.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "lf_barbarabui",
@@ -1879,14 +2025,16 @@ const BRANDS = [
       "leather",
       "silk"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/lf_barbarabui.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅂㅂㄹㅂ",
     "search_keywords": "바바라뷔barbarabuiㅂㅂㄹㅂlfrtwaccessoriesleather 바바라뷔 barbara bui ㅂㅂㄹㅂ lf rtw accessories leather",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=Barbara%20Bui",
-    "logo_svg": "./assets/logos/svg/lf_barbarabui.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=Barbara%20Bui",
+    "logo_svg": "./assets/logos/svg/lf_barbarabui.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "lf_dunst",
@@ -1903,14 +2051,16 @@ const BRANDS = [
       "denim",
       "cotton"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/lf_dunst.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㅅㅌ",
     "search_keywords": "던스트dunstㄷㅅㅌlfgenderlesscontemporary 던스트 dunst ㄷㅅㅌ lf genderless contemporary",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=DUNST",
-    "logo_svg": "./assets/logos/svg/lf_dunst.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=DUNST",
+    "logo_svg": "./assets/logos/svg/lf_dunst.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 10~40만원대 형성"
   },
   {
     "id": "lf_reebok",
@@ -1929,14 +2079,16 @@ const BRANDS = [
       "polyester",
       "mesh"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/lf_reebok.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄹㅂ",
     "search_keywords": "리복reebokㄹㅂlfclassictrainingrunning 리복 reebok ㄹㅂ lf classic training running",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=REEBOK",
-    "logo_svg": "./assets/logos/svg/lf_reebok.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=REEBOK",
+    "logo_svg": "./assets/logos/svg/lf_reebok.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 8~25만원대 형성"
   },
   {
     "id": "lf_tngt",
@@ -1958,8 +2110,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅌㅇㅈㅌ",
     "search_keywords": "티엔지티tngtㅌㅇㅈㅌlfmencasualsuit 티엔지티 tngt ㅌㅇㅈㅌ lf men casual suit",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=TNGT",
-    "logo_svg": "./assets/logos/svg/lf_tngt.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=TNGT",
+    "logo_svg": "./assets/logos/svg/lf_tngt.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 10~30만원대 형성"
   },
   {
     "id": "lf_ilcorso",
@@ -1981,8 +2135,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅇㅋㄹㅅ",
     "search_keywords": "일코르소ilcorsoㅇㅋㄹㅅlflifestyleshoes 일코르소 il corso ㅇㅋㄹㅅ lf lifestyle shoes",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=IL%20CORSO",
-    "logo_svg": "./assets/logos/svg/lf_ilcorso.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=IL%20CORSO",
+    "logo_svg": "./assets/logos/svg/lf_ilcorso.svg",
+    "brand_type": "own",
+    "price_detail": "잡화 주력 제품군 8~20만원대 형성"
   },
   {
     "id": "lf_raum",
@@ -1999,14 +2155,16 @@ const BRANDS = [
       "silk blend",
       "wool"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/lf_raum.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄹㅇ",
     "search_keywords": "라움raumㄹㅇlfwomenpremiumcontemporary 라움 raum ㄹㅇ lf women premium contemporary",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=RAUM",
-    "logo_svg": "./assets/logos/svg/lf_raum.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=RAUM",
+    "logo_svg": "./assets/logos/svg/lf_raum.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "lf_barbour",
@@ -2025,14 +2183,16 @@ const BRANDS = [
       "waxed cotton",
       "wool"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/lf_barbour.png",
     "logo_fallback": "clearbit",
     "notes": "왁스 코팅 전문, 별도 왁싱 서비스 필요",
     "chosung": "ㅂㅂ",
     "search_keywords": "바버barbourㅂㅂlfbritishouterwearwaxjacketheritage 바버 barbour ㅂㅂ lf british outerwear wax jacket heritage",
-    "shop_url": "https://www.lfmall.co.kr/search.do?cmd=search&text=BARBOUR",
-    "logo_svg": "./assets/logos/svg/lf_barbour.svg"
+    "shop_url": "https://m.lfmall.co.kr/search.do?searchTerm=BARBOUR",
+    "logo_svg": "./assets/logos/svg/lf_barbour.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "si_giorgioarmani",
@@ -2053,14 +2213,16 @@ const BRANDS = [
       "cashmere",
       "premium wool"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/si_giorgioarmani.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㄹㅈㅇㅇㄹㅁㄴ",
     "search_keywords": "조르지오아르마니giorgioarmaniㅈㄹㅈㅇㅇㄹㅁㄴ신세계인터내셔날privértwmenrtwwomencasa 조르지오아르마니 giorgio armani ㅈㄹㅈㅇㅇㄹㅁㄴ 신세계인터내셔날 privé rtw men rtw women casa",
-    "shop_url": "https://www.sivillage.com/search/all?query=GIORGIO%20ARMANI",
-    "logo_svg": "./assets/logos/svg/si_giorgioarmani.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=GIORGIO%20ARMANI",
+    "logo_svg": "./assets/logos/svg/si_giorgioarmani.svg",
+    "brand_type": "import",
+    "price_detail": "남성복 주력 제품군 150~800만원대 형성"
   },
   {
     "id": "si_emporioarmani",
@@ -2080,14 +2242,16 @@ const BRANDS = [
       "wool blend",
       "cotton"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/si_emporioarmani.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㅍㄹㅇㅇㄹㅁㄴ",
     "search_keywords": "엠포리오아르마니emporioarmaniㅇㅍㄹㅇㅇㄹㅁㄴ신세계인터내셔날ea7underwearjuniorwatches 엠포리오아르마니 emporio armani ㅇㅍㄹㅇㅇㄹㅁㄴ 신세계인터내셔날 ea7 underwear junior watches",
-    "shop_url": "https://www.sivillage.com/search/all?query=EMPORIO%20ARMANI",
-    "logo_svg": "./assets/logos/svg/si_emporioarmani.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=EMPORIO%20ARMANI",
+    "logo_svg": "./assets/logos/svg/si_emporioarmani.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 30~120만원대 형성"
   },
   {
     "id": "si_armaniexchange",
@@ -2106,14 +2270,16 @@ const BRANDS = [
       "cotton",
       "polyester"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/si_armaniexchange.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㄹㅁㄴㅇㅅㅊㅇㅈ",
     "search_keywords": "아르마니익스체인지armaniexchangeㅇㄹㅁㄴㅇㅅㅊㅇㅈ신세계인터내셔날casualdenimaccessories 아르마니익스체인지 armani exchange ㅇㄹㅁㄴㅇㅅㅊㅇㅈ 신세계인터내셔날 casual denim accessories",
-    "shop_url": "https://www.sivillage.com/search/all?query=ARMANI%20EXCHANGE",
-    "logo_svg": "./assets/logos/svg/si_armaniexchange.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=ARMANI%20EXCHANGE",
+    "logo_svg": "./assets/logos/svg/si_armaniexchange.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 10~40만원대 형성"
   },
   {
     "id": "si_brunellocucinelli",
@@ -2134,14 +2300,16 @@ const BRANDS = [
       "silk",
       "vicuña"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/si_brunellocucinelli.svg",
     "logo_fallback": "clearbit",
     "notes": "캐시미어의 제왕, 리스크 TOP 1",
     "chosung": "ㅂㄹㄴㄹㅋㅊㄴㄹ",
     "search_keywords": "브루넬로쿠치넬리brunellocucinelliㅂㄹㄴㄹㅋㅊㄴㄹ신세계인터내셔날cashmeresolomeomenwomen 브루넬로쿠치넬리 brunello cucinelli ㅂㄹㄴㄹㅋㅊㄴㄹ 신세계인터내셔날 cashmere solomeo men women",
-    "shop_url": "https://www.sivillage.com/search/all?query=BRUNELLO%20CUCINELLI",
-    "logo_svg": "./assets/logos/svg/si_brunellocucinelli.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=BRUNELLO%20CUCINELLI",
+    "logo_svg": "./assets/logos/svg/si_brunellocucinelli.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 200~1000만원대 형성"
   },
   {
     "id": "si_chromehearts",
@@ -2162,14 +2330,16 @@ const BRANDS = [
       "exotic leather",
       "hardware"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/si_chromehearts.png",
     "logo_fallback": "initial",
     "notes": "실버 주얼리·가죽 공방",
     "chosung": "ㅋㄹㅎㅊ",
     "search_keywords": "크롬하츠chromeheartsㅋㄹㅎㅊ신세계인터내셔날jewelryleathereyewearhome 크롬하츠 chrome hearts ㅋㄹㅎㅊ 신세계인터내셔날 jewelry leather eyewear home",
-    "shop_url": "https://www.sivillage.com/search/all?query=CHROME%20HEARTS",
-    "logo_svg": "./assets/logos/svg/si_chromehearts.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=CHROME%20HEARTS",
+    "logo_svg": "./assets/logos/svg/si_chromehearts.svg",
+    "brand_type": "import",
+    "price_detail": "액세서리 주력 제품군 100~2000만원대 형성"
   },
   {
     "id": "si_rickowens",
@@ -2190,14 +2360,16 @@ const BRANDS = [
       "cashmere",
       "silk"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/si_rickowens.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄹㅇㅇㅅ",
     "search_keywords": "릭오웬스rickowensㄹㅇㅇㅅ신세계인터내셔날maindrkshdwliliesfurniture 릭오웬스 rick owens ㄹㅇㅇㅅ 신세계인터내셔날 main drkshdw lilies furniture",
-    "shop_url": "https://www.sivillage.com/search/all?query=RICK%20OWENS",
-    "logo_svg": "./assets/logos/svg/si_rickowens.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=RICK%20OWENS",
+    "logo_svg": "./assets/logos/svg/si_rickowens.svg",
+    "brand_type": "license",
+    "price_detail": "캐주얼 주력 제품군 80~500만원대 형성"
   },
   {
     "id": "si_paulsmith",
@@ -2216,14 +2388,16 @@ const BRANDS = [
       "wool",
       "silk lining"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/si_paulsmith.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅍㅅㅁㅅ",
     "search_keywords": "폴스미스paulsmithㅍㅅㅁㅅ신세계인터내셔날mainpspaulsmithaccessories 폴스미스 paul smith ㅍㅅㅁㅅ 신세계인터내셔날 main ps paul smith accessories",
-    "shop_url": "https://www.sivillage.com/search/all?query=PAUL%20SMITH",
-    "logo_svg": "./assets/logos/svg/si_paulsmith.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=PAUL%20SMITH",
+    "logo_svg": "./assets/logos/svg/si_paulsmith.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 30~120만원대 형성"
   },
   {
     "id": "si_herno",
@@ -2244,14 +2418,16 @@ const BRANDS = [
       "silk",
       "Gore-Tex"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/si_herno.svg",
     "logo_fallback": "clearbit",
     "notes": "기능성 럭셔리 아우터",
     "chosung": "ㅇㄹㄴ",
     "search_keywords": "에르노hernoㅇㄹㄴ신세계인터내셔날laminargloberesortin-tech 에르노 herno ㅇㄹㄴ 신세계인터내셔날 laminar globe resort in-tech",
-    "shop_url": "https://www.sivillage.com/search/all?query=HERNO",
-    "logo_svg": "./assets/logos/svg/si_herno.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=HERNO",
+    "logo_svg": "./assets/logos/svg/si_herno.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 80~300만원대 형성"
   },
   {
     "id": "si_jlindeberg",
@@ -2269,14 +2445,16 @@ const BRANDS = [
     "risk_materials": [
       "technical fabrics"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/si_jlindeberg.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅇㄹㄷㅂㄱ",
     "search_keywords": "제이린드버그j.lindebergㅈㅇㄹㄷㅂㄱ신세계인터내셔날golffashionski 제이린드버그 j.lindeberg ㅈㅇㄹㄷㅂㄱ 신세계인터내셔날 golf fashion ski",
-    "shop_url": "https://www.sivillage.com/search/all?query=J.LINDEBERG",
-    "logo_svg": "./assets/logos/svg/si_jlindeberg.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=J.LINDEBERG",
+    "logo_svg": "./assets/logos/svg/si_jlindeberg.svg",
+    "brand_type": "own",
+    "price_detail": "골프 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "si_akris",
@@ -2295,14 +2473,16 @@ const BRANDS = [
       "double-face cashmere",
       "horsehair"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/si_akris.svg",
     "logo_fallback": "clearbit",
     "notes": "스위스 쿠튀르, 더블페이스 기법",
     "chosung": "ㅇㅋㄹㅅ",
     "search_keywords": "아크리스akrisㅇㅋㄹㅅ신세계인터내셔날mainpunto 아크리스 akris ㅇㅋㄹㅅ 신세계인터내셔날 main punto",
-    "shop_url": "https://www.sivillage.com/search/all?query=AKRIS",
-    "logo_svg": "./assets/logos/svg/si_akris.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=AKRIS",
+    "logo_svg": "./assets/logos/svg/si_akris.svg",
+    "brand_type": "import",
+    "price_detail": "여성복 주력 제품군 100~500만원대 형성"
   },
   {
     "id": "si_courrèges",
@@ -2320,14 +2500,16 @@ const BRANDS = [
       "vinyl",
       "patent leather"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/si_courrèges.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅋㄹㅈ",
     "search_keywords": "쿠레쥬courrègesㅋㄹㅈ신세계인터내셔날rtwaccessories 쿠레쥬 courrèges ㅋㄹㅈ 신세계인터내셔날 rtw accessories",
-    "shop_url": "https://www.sivillage.com/search/all?query=Courr%C3%A8ges",
-    "logo_svg": "./assets/logos/svg/si_courrèges.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=Courr%C3%A8ges",
+    "logo_svg": "./assets/logos/svg/si_courrèges.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "si_erdem",
@@ -2346,14 +2528,16 @@ const BRANDS = [
       "silk",
       "embroidery"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/si_erdem.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄹㄷ",
     "search_keywords": "에르뎀erdemㅇㄹㄷ신세계인터내셔날rtwbridal 에르뎀 erdem ㅇㄹㄷ 신세계인터내셔날 rtw bridal",
-    "shop_url": "https://www.sivillage.com/search/all?query=ERDEM",
-    "logo_svg": "./assets/logos/svg/si_erdem.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=ERDEM",
+    "logo_svg": "./assets/logos/svg/si_erdem.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 50~200만원대 형성"
   },
   {
     "id": "si_enfantsrichesdéprimés",
@@ -2372,14 +2556,16 @@ const BRANDS = [
       "leather",
       "hand-distressed"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/svg/si_enfantsrichesdéprimés.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅍㄹㅅㄷㅍㄹㅁ",
     "search_keywords": "앙팡리쉬데프리메enfantsrichesdéprimésㅇㅍㄹㅅㄷㅍㄹㅁ신세계인터내셔날streetwear-luxurydenimleather 앙팡리쉬데프리메 enfants riches déprimés ㅇㅍㄹㅅㄷㅍㄹㅁ 신세계인터내셔날 streetwear-luxury denim leather",
-    "shop_url": "https://www.sivillage.com/search/all?query=ENFANTS%20RICHES%20D%C3%89PRIM%C3%89S",
-    "logo_svg": "./assets/logos/svg/si_enfantsrichesdéprimés.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=ENFANTS%20RICHES%20D%C3%89PRIM%C3%89S",
+    "logo_svg": "./assets/logos/svg/si_enfantsrichesdéprimés.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 80~500만원대 형성"
   },
   {
     "id": "si_studiotomboy",
@@ -2397,14 +2583,16 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/si_studiotomboy.png",
     "logo_fallback": "initial",
     "notes": "매출 1000억+ 자체 여성복",
     "chosung": "ㅅㅌㄷㅇㅌㅂㅇ",
     "search_keywords": "스튜디오톰보이studiotomboyㅅㅌㄷㅇㅌㅂㅇ신세계인터내셔날womensportsmichellwool 스튜디오톰보이 studio tomboy ㅅㅌㄷㅇㅌㅂㅇ 신세계인터내셔날 women sports michell wool",
-    "shop_url": "https://www.sivillage.com/search/all?query=STUDIO%20TOMBOY",
-    "logo_svg": "./assets/logos/svg/si_studiotomboy.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=STUDIO%20TOMBOY",
+    "logo_svg": "./assets/logos/svg/si_studiotomboy.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~40만원대 형성"
   },
   {
     "id": "si_vov",
@@ -2420,14 +2608,16 @@ const BRANDS = [
     "risk_materials": [
       "polyester blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/si_vov.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅂㅂ",
     "search_keywords": "보브vovㅂㅂ신세계인터내셔날womenelegant 보브 vov ㅂㅂ 신세계인터내셔날 women elegant",
-    "shop_url": "https://www.sivillage.com/search/all?query=VOV",
-    "logo_svg": "./assets/logos/svg/si_vov.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=VOV",
+    "logo_svg": "./assets/logos/svg/si_vov.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~35만원대 형성"
   },
   {
     "id": "si_g-cut",
@@ -2443,14 +2633,16 @@ const BRANDS = [
     "risk_materials": [
       "blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/si_g-cut.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅈㅋ",
     "search_keywords": "지컷g-cutㅈㅋ신세계인터내셔날womencontemporary 지컷 g-cut ㅈㅋ 신세계인터내셔날 women contemporary",
-    "shop_url": "https://www.sivillage.com/search/all?query=G-CUT",
-    "logo_svg": "./assets/logos/svg/si_g-cut.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=G-CUT",
+    "logo_svg": "./assets/logos/svg/si_g-cut.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~35만원대 형성"
   },
   {
     "id": "si_dellalana",
@@ -2467,14 +2659,16 @@ const BRANDS = [
       "wool",
       "cashmere blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/si_dellalana.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㄹㄹㄴ",
     "search_keywords": "델라라나dellalanaㄷㄹㄹㄴ신세계인터내셔날womenpremiumwool 델라라나 della lana ㄷㄹㄹㄴ 신세계인터내셔날 women premium wool",
-    "shop_url": "https://www.sivillage.com/search/all?query=DELLA%20LANA",
-    "logo_svg": "./assets/logos/svg/si_dellalana.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=DELLA%20LANA",
+    "logo_svg": "./assets/logos/svg/si_dellalana.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "si_ilail",
@@ -2490,14 +2684,16 @@ const BRANDS = [
     "risk_materials": [
       "blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/si_ilail.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄹㅇ",
     "search_keywords": "일라일ilailㅇㄹㅇ신세계인터내셔날women 일라일 ilail ㅇㄹㅇ 신세계인터내셔날 women",
-    "shop_url": "https://www.sivillage.com/search/all?query=ILAIL",
-    "logo_svg": "./assets/logos/svg/si_ilail.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=ILAIL",
+    "logo_svg": "./assets/logos/svg/si_ilail.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~35만원대 형성"
   },
   {
     "id": "si_stjohn",
@@ -2515,14 +2711,16 @@ const BRANDS = [
       "silk knit",
       "wool knit"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/si_stjohn.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅅㅈ",
     "search_keywords": "센존st.johnㅅㅈ신세계인터내셔날knitrtwbluelabel 센존 st. john ㅅㅈ 신세계인터내셔날 knit rtw blue label",
-    "shop_url": "https://www.sivillage.com/search/all?query=ST.%20JOHN",
-    "logo_svg": "./assets/logos/svg/si_stjohn.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=ST.%20JOHN",
+    "logo_svg": "./assets/logos/svg/si_stjohn.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 40~150만원대 형성"
   },
   {
     "id": "si_aquascutum",
@@ -2541,14 +2739,16 @@ const BRANDS = [
       "wool",
       "gabardine"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/si_aquascutum.svg",
     "logo_fallback": "initial",
     "notes": "1851 런던, 워터프루프 원단 발명",
     "chosung": "ㅇㅋㅇㅅㅋㅌ",
     "search_keywords": "아쿠아스큐텀aquascutumㅇㅋㅇㅅㅋㅌ신세계인터내셔날britishheritagetrenchclubcheck 아쿠아스큐텀 aquascutum ㅇㅋㅇㅅㅋㅌ 신세계인터내셔날 british heritage trench club check",
-    "shop_url": "https://www.sivillage.com/search/all?query=AQUASCUTUM",
-    "logo_svg": "./assets/logos/svg/si_aquascutum.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=AQUASCUTUM",
+    "logo_svg": "./assets/logos/svg/si_aquascutum.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "si_jonesnewyork",
@@ -2564,14 +2764,16 @@ const BRANDS = [
     "risk_materials": [
       "polyester blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/si_jonesnewyork.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅈㅅㄴㅇ",
     "search_keywords": "존스뉴욕jonesnewyorkㅈㅅㄴㅇ신세계인터내셔날womencareer 존스뉴욕 jones new york ㅈㅅㄴㅇ 신세계인터내셔날 women career",
-    "shop_url": "https://www.sivillage.com/search/all?query=JONES%20NEW%20YORK",
-    "logo_svg": "./assets/logos/svg/si_jonesnewyork.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=JONES%20NEW%20YORK",
+    "logo_svg": "./assets/logos/svg/si_jonesnewyork.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~30만원대 형성"
   },
   {
     "id": "si_juicycouture",
@@ -2595,8 +2797,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅈㅅㄲㄸㄹ",
     "search_keywords": "쥬시꾸뛰르juicycoutureㅈㅅㄲㄸㄹ신세계인터내셔날casualsportswearvelour 쥬시꾸뛰르 juicy couture ㅈㅅㄲㄸㄹ 신세계인터내셔날 casual sportswear velour",
-    "shop_url": "https://www.sivillage.com/search/all?query=JUICY%20COUTURE",
-    "logo_svg": "./assets/logos/svg/si_juicycouture.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=JUICY%20COUTURE",
+    "logo_svg": "./assets/logos/svg/si_juicycouture.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 8~25만원대 형성"
   },
   {
     "id": "si_nautica",
@@ -2620,8 +2824,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㄴㅌㅋ",
     "search_keywords": "노티카nauticaㄴㅌㅋ신세계인터내셔날mencasualsport 노티카 nautica ㄴㅌㅋ 신세계인터내셔날 men casual sport",
-    "shop_url": "https://www.sivillage.com/search/all?query=NAUTICA",
-    "logo_svg": "./assets/logos/svg/si_nautica.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=NAUTICA",
+    "logo_svg": "./assets/logos/svg/si_nautica.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 8~25만원대 형성"
   },
   {
     "id": "si_harley-davidsoncollections",
@@ -2644,8 +2850,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅎㄹㄷㅇㅂㅅㅋㄹㅅㅅ",
     "search_keywords": "할리데이비슨컬렉션스harley-davidsoncollectionsㅎㄹㄷㅇㅂㅅㅋㄹㅅㅅ신세계인터내셔날licensedlifestyle 할리데이비슨컬렉션스 harley-davidson collections ㅎㄹㄷㅇㅂㅅㅋㄹㅅㅅ 신세계인터내셔날 licensed lifestyle",
-    "shop_url": "https://www.sivillage.com/search/all?query=HARLEY-DAVIDSON%20COLLECTIONS",
-    "logo_svg": "./assets/logos/svg/si_harley-davidsoncollections.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=HARLEY-DAVIDSON%20COLLECTIONS",
+    "logo_svg": "./assets/logos/svg/si_harley-davidsoncollections.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 8~20만원대 형성"
   },
   {
     "id": "si_edited",
@@ -2668,8 +2876,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅇㄷㅌㄷ",
     "search_keywords": "에디티드editedㅇㄷㅌㄷ신세계인터내셔날onlinecontemporary 에디티드 edited ㅇㄷㅌㄷ 신세계인터내셔날 online contemporary",
-    "shop_url": "https://www.sivillage.com/search/all?query=EDITED",
-    "logo_svg": "./assets/logos/svg/si_edited.svg"
+    "shop_url": "https://www.sivillage.com/search/totalSearch.siv?searchTerm=EDITED",
+    "logo_svg": "./assets/logos/svg/si_edited.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "kr_cambridgemembers",
@@ -2690,14 +2900,16 @@ const BRANDS = [
       "loro piana wool",
       "silk"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/kr_cambridgemembers.svg",
     "logo_fallback": "initial",
     "notes": "프리미엄 라인은 S등급 적용",
     "chosung": "ㅋㅂㄹㅈㅁㅂㅅ",
     "search_keywords": "캠브리지멤버스cambridgemembersㅋㅂㄹㅈㅁㅂㅅ코오롱fncs-britainbespokeloropianalinepremium 캠브리지멤버스 cambridge members ㅋㅂㄹㅈㅁㅂㅅ 코오롱fnc s-britain bespoke loro piana line premium",
-    "shop_url": "https://www.kolonmall.com/Search?query=CAMBRIDGE%20MEMBERS",
-    "logo_svg": "./assets/logos/svg/kr_cambridgemembers.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=CAMBRIDGE%20MEMBERS",
+    "logo_svg": "./assets/logos/svg/kr_cambridgemembers.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 40~200만원대 형성"
   },
   {
     "id": "kr_kolonsport",
@@ -2717,14 +2929,16 @@ const BRANDS = [
       "down",
       "technical"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/kr_kolonsport.png",
     "logo_fallback": "initial",
     "notes": "1973 런칭, 한국 대표 아웃도어",
     "chosung": "ㅋㅇㄹㅅㅍㅊ",
     "search_keywords": "코오롱스포츠kolonsportㅋㅇㄹㅅㅍㅊ코오롱fncoutdoorsustainabletrekking 코오롱스포츠 kolon sport ㅋㅇㄹㅅㅍㅊ 코오롱fnc outdoor sustainable trekking",
-    "shop_url": "https://www.kolonmall.com/Search?query=KOLON%20SPORT",
-    "logo_svg": "./assets/logos/svg/kr_kolonsport.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=KOLON%20SPORT",
+    "logo_svg": "./assets/logos/svg/kr_kolonsport.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "kr_series",
@@ -2740,14 +2954,16 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/kr_series.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅅㄹㅈ",
     "search_keywords": "시리즈seriesㅅㄹㅈ코오롱fncwomencontemporary 시리즈 series ㅅㄹㅈ 코오롱fnc women contemporary",
-    "shop_url": "https://www.kolonmall.com/Search?query=SERIES",
-    "logo_svg": "./assets/logos/svg/kr_series.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=SERIES",
+    "logo_svg": "./assets/logos/svg/kr_series.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "kr_re;code",
@@ -2763,14 +2979,16 @@ const BRANDS = [
     "risk_materials": [
       "mixed recycled"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/kr_re;code.svg",
     "logo_fallback": "initial",
     "notes": "업사이클링 전문",
     "chosung": "ㄹㅋㄷ",
     "search_keywords": "래코드re;codeㄹㅋㄷ코오롱fncupcyclingfashion 래코드 re;code ㄹㅋㄷ 코오롱fnc upcycling fashion",
-    "shop_url": "https://www.kolonmall.com/Search?query=RE%3BCODE",
-    "logo_svg": "./assets/logos/svg/kr_re;code.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=RE%3BCODE",
+    "logo_svg": "./assets/logos/svg/kr_re;code.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "kr_customellow",
@@ -2787,14 +3005,16 @@ const BRANDS = [
     "risk_materials": [
       "cotton blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/kr_customellow.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅋㅅㅌㅁㄹㅇ",
     "search_keywords": "커스텀멜로우customellowㅋㅅㅌㅁㄹㅇ코오롱fncmencasualsmart 커스텀멜로우 customellow ㅋㅅㅌㅁㄹㅇ 코오롱fnc men casual smart",
-    "shop_url": "https://www.kolonmall.com/Search?query=CUSTOMELLOW",
-    "logo_svg": "./assets/logos/svg/kr_customellow.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=CUSTOMELLOW",
+    "logo_svg": "./assets/logos/svg/kr_customellow.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 10~40만원대 형성"
   },
   {
     "id": "kr_henrycotton's",
@@ -2812,14 +3032,16 @@ const BRANDS = [
       "cotton",
       "linen"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/kr_henrycotton's.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅎㄹㅋㅌ",
     "search_keywords": "헨리코튼henrycotton'sㅎㄹㅋㅌ코오롱fncitaliancasualgolf 헨리코튼 henry cotton's ㅎㄹㅋㅌ 코오롱fnc italian casual golf",
-    "shop_url": "https://www.kolonmall.com/Search?query=HENRY%20COTTON%27S",
-    "logo_svg": "./assets/logos/svg/kr_henrycotton's.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=HENRY%20COTTON'S",
+    "logo_svg": "./assets/logos/svg/kr_henrycotton's.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 10~40만원대 형성"
   },
   {
     "id": "kr_luckychouette",
@@ -2838,14 +3060,16 @@ const BRANDS = [
       "wool",
       "sequins"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/kr_luckychouette.png",
     "logo_fallback": "initial",
     "notes": "디자이너 김재현, 2005 런칭",
     "chosung": "ㄹㅋㅅㅇㄸ",
     "search_keywords": "럭키슈에뜨luckychouetteㄹㅋㅅㅇㄸ코오롱fncwomendesigneraccessories 럭키슈에뜨 lucky chouette ㄹㅋㅅㅇㄸ 코오롱fnc women designer accessories",
-    "shop_url": "https://www.kolonmall.com/Search?query=LUCKY%20CHOUETTE",
-    "logo_svg": "./assets/logos/svg/kr_luckychouette.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=LUCKY%20CHOUETTE",
+    "logo_svg": "./assets/logos/svg/kr_luckychouette.svg",
+    "brand_type": "license",
+    "price_detail": "여성복 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "kr_couronne",
@@ -2863,14 +3087,16 @@ const BRANDS = [
     "risk_materials": [
       "premium leather"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/kr_couronne.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅋㄹ",
     "search_keywords": "쿠론couronneㅋㄹ코오롱fncleathergoodsrtwaccessories 쿠론 couronne ㅋㄹ 코오롱fnc leather goods rtw accessories",
-    "shop_url": "https://www.kolonmall.com/Search?query=COURONNE",
-    "logo_svg": "./assets/logos/svg/kr_couronne.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=COURONNE",
+    "logo_svg": "./assets/logos/svg/kr_couronne.svg",
+    "brand_type": "own",
+    "price_detail": "액세서리 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "kr_suecommabonnie",
@@ -2888,14 +3114,16 @@ const BRANDS = [
       "leather",
       "suede"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/kr_suecommabonnie.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅅㅋㅁㅂㄴ",
     "search_keywords": "슈콤마보니suecommabonnieㅅㅋㅁㅂㄴ코오롱fncwomenshoesbags 슈콤마보니 suecomma bonnie ㅅㅋㅁㅂㄴ 코오롱fnc women shoes bags",
-    "shop_url": "https://www.kolonmall.com/Search?query=SUECOMMA%20BONNIE",
-    "logo_svg": "./assets/logos/svg/kr_suecommabonnie.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=SUECOMMA%20BONNIE",
+    "logo_svg": "./assets/logos/svg/kr_suecommabonnie.svg",
+    "brand_type": "own",
+    "price_detail": "잡화 주력 제품군 15~40만원대 형성"
   },
   {
     "id": "kr_g/fore",
@@ -2914,14 +3142,16 @@ const BRANDS = [
       "leather",
       "technical"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/kr_g_fore.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅈㅍㅇ",
     "search_keywords": "지포어g/foreㅈㅍㅇ코오롱fncgolfpremiumshoesgloves 지포어 g/fore ㅈㅍㅇ 코오롱fnc golf premium shoes gloves",
-    "shop_url": "https://www.kolonmall.com/Search?query=G/FORE",
-    "logo_svg": "./assets/logos/svg/kr_g_fore.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=G%2FFORE",
+    "logo_svg": "./assets/logos/svg/kr_g_fore.svg",
+    "brand_type": "own",
+    "price_detail": "골프 주력 제품군 20~50만원대 형성"
   },
   {
     "id": "kr_waac",
@@ -2944,8 +3174,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅇ",
     "search_keywords": "왁waacㅇ코오롱fncgolfcasual 왁 waac ㅇ 코오롱fnc golf casual",
-    "shop_url": "https://www.kolonmall.com/Search?query=WAAC",
-    "logo_svg": "./assets/logos/svg/kr_waac.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=WAAC",
+    "logo_svg": "./assets/logos/svg/kr_waac.svg",
+    "brand_type": "own",
+    "price_detail": "골프 주력 제품군 10~25만원대 형성"
   },
   {
     "id": "kr_elord",
@@ -2967,8 +3199,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅇㄹㄷ",
     "search_keywords": "엘로드elordㅇㄹㄷ코오롱fncwomencasual 엘로드 elord ㅇㄹㄷ 코오롱fnc women casual",
-    "shop_url": "https://www.kolonmall.com/Search?query=ELORD",
-    "logo_svg": "./assets/logos/svg/kr_elord.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=ELORD",
+    "logo_svg": "./assets/logos/svg/kr_elord.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~25만원대 형성"
   },
   {
     "id": "kr_marcjacobs",
@@ -2988,14 +3222,16 @@ const BRANDS = [
       "leather",
       "silk"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/kr_marcjacobs.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅁㅋㅈㅇㅋㅅ",
     "search_keywords": "마크제이콥스marcjacobsㅁㅋㅈㅇㅋㅅ코오롱fncrtwthetotebagsnapshotaccessories 마크제이콥스 marc jacobs ㅁㅋㅈㅇㅋㅅ 코오롱fnc rtw the tote bag snapshot accessories",
-    "shop_url": "https://www.kolonmall.com/Search?query=Marc%20Jacobs",
-    "logo_svg": "./assets/logos/svg/kr_marcjacobs.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=Marc%20Jacobs",
+    "logo_svg": "./assets/logos/svg/kr_marcjacobs.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 30~150만원대 형성"
   },
   {
     "id": "kr_neilbarrett",
@@ -3013,14 +3249,16 @@ const BRANDS = [
       "leather",
       "wool"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/kr_neilbarrett.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄴㅂㄹ",
     "search_keywords": "닐바렛neilbarrettㄴㅂㄹ코오롱fncmenmodernsneakers 닐바렛 neil barrett ㄴㅂㄹ 코오롱fnc men modern sneakers",
-    "shop_url": "https://www.kolonmall.com/Search?query=Neil%20Barrett",
-    "logo_svg": "./assets/logos/svg/kr_neilbarrett.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=Neil%20Barrett",
+    "logo_svg": "./assets/logos/svg/kr_neilbarrett.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "kr_iro",
@@ -3039,14 +3277,16 @@ const BRANDS = [
       "leather",
       "linen"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/kr_iro.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅇㄹ",
     "search_keywords": "이로iroㅇㄹ코오롱fncfrenchcontemporarywomenmen 이로 iro ㅇㄹ 코오롱fnc french contemporary women men",
-    "shop_url": "https://www.kolonmall.com/Search?query=IRO",
-    "logo_svg": "./assets/logos/svg/kr_iro.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=IRO",
+    "logo_svg": "./assets/logos/svg/kr_iro.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 20~60만원대 형성"
   },
   {
     "id": "kr_commonground",
@@ -3062,14 +3302,16 @@ const BRANDS = [
     "risk_materials": [
       "varies"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/kr_commonground.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅋㅁㄱㄹㅇㄷ",
     "search_keywords": "커먼그라운드commongroundㅋㅁㄱㄹㅇㄷ코오롱fncmulti-brand 커먼그라운드 common ground ㅋㅁㄱㄹㅇㄷ 코오롱fnc multi-brand",
-    "shop_url": "https://www.kolonmall.com/Search?query=COMMON%20GROUND",
-    "logo_svg": "./assets/logos/svg/kr_commonground.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=COMMON%20GROUND",
+    "logo_svg": "./assets/logos/svg/kr_commonground.svg",
+    "brand_type": "own",
+    "price_detail": "편집숍 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "kr_goldenbear",
@@ -3087,14 +3329,16 @@ const BRANDS = [
       "leather",
       "wool"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/kr_goldenbear.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄱㄷㅂㅇ",
     "search_keywords": "골든베어goldenbearㄱㄷㅂㅇ코오롱fncvarsityjacketsleatherjackets 골든베어 golden bear ㄱㄷㅂㅇ 코오롱fnc varsity jackets leather jackets",
-    "shop_url": "https://www.kolonmall.com/Search?query=GOLDEN%20BEAR",
-    "logo_svg": "./assets/logos/svg/kr_goldenbear.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=GOLDEN%20BEAR",
+    "logo_svg": "./assets/logos/svg/kr_goldenbear.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 20~50만원대 형성"
   },
   {
     "id": "kr_honmaclub",
@@ -3111,14 +3355,16 @@ const BRANDS = [
     "risk_materials": [
       "technical fabrics"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/kr_honmaclub.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅎㅁㅋㄹ",
     "search_keywords": "혼마클럽honmaclubㅎㅁㅋㄹ코오롱fncgolfapparelequipment 혼마클럽 honma club ㅎㅁㅋㄹ 코오롱fnc golf apparel equipment",
-    "shop_url": "https://www.kolonmall.com/Search?query=HONMA%20CLUB",
-    "logo_svg": "./assets/logos/svg/kr_honmaclub.svg"
+    "shop_url": "https://www.kolonmall.com/Search?searchWord=HONMA%20CLUB",
+    "logo_svg": "./assets/logos/svg/kr_honmaclub.svg",
+    "brand_type": "own",
+    "price_detail": "골프 주력 제품군 15~40만원대 형성"
   },
   {
     "id": "fnf_mlb",
@@ -3144,7 +3390,9 @@ const BRANDS = [
     "chosung": "ㅇㅇㅂ",
     "search_keywords": "엠엘비mlbㅇㅇㅂf&fstreetmonogramvarsity 엠엘비 mlb ㅇㅇㅂ f&f street monogram varsity",
     "shop_url": "https://www.mlb-korea.com",
-    "logo_svg": "./assets/logos/svg/fnf_mlb.svg"
+    "logo_svg": "./assets/logos/svg/fnf_mlb.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "fnf_mlbkids",
@@ -3167,7 +3415,9 @@ const BRANDS = [
     "chosung": "ㅇㅇㅂㅋㅈ",
     "search_keywords": "엠엘비키즈mlbkidsㅇㅇㅂㅋㅈf&fkids 엠엘비키즈 mlb kids ㅇㅇㅂㅋㅈ f&f kids",
     "shop_url": "https://www.mlb-korea.com/kids",
-    "logo_svg": "./assets/logos/svg/fnf_mlbkids.svg"
+    "logo_svg": "./assets/logos/svg/fnf_mlbkids.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 3~10만원대 형성"
   },
   {
     "id": "fnf_discoveryexpedition",
@@ -3186,14 +3436,16 @@ const BRANDS = [
       "down",
       "technical"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/fnf_discoveryexpedition.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㅅㅋㅂㄹㅇㅅㅍㄷㅅ",
     "search_keywords": "디스커버리익스페디션discoveryexpeditionㄷㅅㅋㅂㄹㅇㅅㅍㄷㅅf&foutdoorlifestylekids 디스커버리익스페디션 discovery expedition ㄷㅅㅋㅂㄹㅇㅅㅍㄷㅅ f&f outdoor lifestyle kids",
     "shop_url": "https://www.discover-expedition.com",
-    "logo_svg": "./assets/logos/svg/fnf_discoveryexpedition.svg"
+    "logo_svg": "./assets/logos/svg/fnf_discoveryexpedition.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 10~40만원대 형성"
   },
   {
     "id": "fnf_duvetica",
@@ -3213,14 +3465,16 @@ const BRANDS = [
       "fur",
       "technical nylon"
     ],
-    "wash_label": "VIP 특수세탁",
+    "wash_label": "⚠️ VIP 전문 세탁 (명품 전문점 권장)",
     "logo_url": "./assets/logos/fnf_duvetica.png",
     "logo_fallback": "clearbit",
     "notes": "2018 F&F 인수, 프리미엄 다운 전문",
     "chosung": "ㄷㅂㅌㅋ",
     "search_keywords": "듀베티카duveticaㄷㅂㅌㅋf&fpremiumdownlightweightfurtrim 듀베티카 duvetica ㄷㅂㅌㅋ f&f premium down lightweight fur trim",
     "shop_url": "https://www.duvetica.co.kr",
-    "logo_svg": "./assets/logos/svg/fnf_duvetica.svg"
+    "logo_svg": "./assets/logos/svg/fnf_duvetica.svg",
+    "brand_type": "import",
+    "price_detail": "캐주얼 주력 제품군 80~250만원대 형성"
   },
   {
     "id": "fnf_stretchangels",
@@ -3244,7 +3498,9 @@ const BRANDS = [
     "chosung": "ㅅㅌㄹㅊㅇㅈㅅ",
     "search_keywords": "스트레치엔젤스stretchangelsㅅㅌㄹㅊㅇㅈㅅf&fbagsaccessories 스트레치엔젤스 stretch angels ㅅㅌㄹㅊㅇㅈㅅ f&f bags accessories",
     "shop_url": "https://www.stretchAngels.com",
-    "logo_svg": "./assets/logos/svg/fnf_stretchangels.svg"
+    "logo_svg": "./assets/logos/svg/fnf_stretchangels.svg",
+    "brand_type": "own",
+    "price_detail": "액세서리 주력 제품군 3~10만원대 형성"
   },
   {
     "id": "fnf_supra",
@@ -3269,7 +3525,9 @@ const BRANDS = [
     "chosung": "ㅅㅍㄹ",
     "search_keywords": "수프라supraㅅㅍㄹf&ffootwearstreetwear 수프라 supra ㅅㅍㄹ f&f footwear streetwear",
     "shop_url": "https://www.suprafootwear.co.kr",
-    "logo_svg": "./assets/logos/svg/fnf_supra.svg"
+    "logo_svg": "./assets/logos/svg/fnf_supra.svg",
+    "brand_type": "own",
+    "price_detail": "잡화 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "fnf_sergiotacchini",
@@ -3288,14 +3546,16 @@ const BRANDS = [
       "polyester",
       "cotton blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/fnf_sergiotacchini.png",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㅅㄹㅈㅇㅌㅋㄴ",
     "search_keywords": "세르지오타키니sergiotacchiniㅅㄹㅈㅇㅌㅋㄴf&ftennislifestylesportheritage 세르지오타키니 sergio tacchini ㅅㄹㅈㅇㅌㅋㄴ f&f tennis lifestyle sport heritage",
     "shop_url": "https://www.sergiotacchini.co.kr",
-    "logo_svg": "./assets/logos/svg/fnf_sergiotacchini.svg"
+    "logo_svg": "./assets/logos/svg/fnf_sergiotacchini.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 10~30만원대 형성"
   },
   {
     "id": "el_newbalance",
@@ -3317,14 +3577,16 @@ const BRANDS = [
       "mesh",
       "leather"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/el_newbalance.svg",
     "logo_fallback": "clearbit",
     "notes": "",
     "chosung": "ㄴㅂㄹㅅ",
     "search_keywords": "뉴발란스newbalanceㄴㅂㄹㅅ이랜드9905742002rfreshfoamlifestyle 뉴발란스 new balance ㄴㅂㄹㅅ 이랜드 990 574 2002r fresh foam lifestyle",
-    "shop_url": "https://www.elandmall.co.kr/search?q=NEW%20BALANCE",
-    "logo_svg": "./assets/logos/svg/el_newbalance.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=NEW%20BALANCE",
+    "logo_svg": "./assets/logos/svg/el_newbalance.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 8~30만원대 형성"
   },
   {
     "id": "el_newbalancekids",
@@ -3347,8 +3609,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㄴㅂㄹㅅㅋㅈ",
     "search_keywords": "뉴발란스키즈newbalancekidsㄴㅂㄹㅅㅋㅈ이랜드kids 뉴발란스키즈 new balance kids ㄴㅂㄹㅅㅋㅈ 이랜드 kids",
-    "shop_url": "https://www.elandmall.co.kr/search?q=NEW%20BALANCE%20KIDS",
-    "logo_svg": "./assets/logos/svg/el_newbalancekids.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=NEW%20BALANCE%20KIDS",
+    "logo_svg": "./assets/logos/svg/el_newbalancekids.svg",
+    "brand_type": "own",
+    "price_detail": "스포츠 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "el_spao",
@@ -3373,8 +3637,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅅㅍㅇ",
     "search_keywords": "스파오spaoㅅㅍㅇ이랜드menwomencollab 스파오 spao ㅅㅍㅇ 이랜드 men women collab",
-    "shop_url": "https://www.elandmall.co.kr/search?q=SPAO",
-    "logo_svg": "./assets/logos/svg/el_spao.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=SPAO",
+    "logo_svg": "./assets/logos/svg/el_spao.svg",
+    "brand_type": "own",
+    "price_detail": "SPA 주력 제품군 1~5만원대 형성"
   },
   {
     "id": "el_whoau",
@@ -3397,8 +3663,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅎㅇㅇ",
     "search_keywords": "후아유who.a.uㅎㅇㅇ이랜드americancasual 후아유 who.a.u ㅎㅇㅇ 이랜드 american casual",
-    "shop_url": "https://www.elandmall.co.kr/search?q=WHO.A.U",
-    "logo_svg": "./assets/logos/svg/el_whoau.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=WHO.A.U",
+    "logo_svg": "./assets/logos/svg/el_whoau.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 2~5만원대 형성"
   },
   {
     "id": "el_mixxo",
@@ -3421,8 +3689,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅁㅆ",
     "search_keywords": "미쏘mixxoㅁㅆ이랜드womenspa 미쏘 mixxo ㅁㅆ 이랜드 women spa",
-    "shop_url": "https://www.elandmall.co.kr/search?q=MIXXO",
-    "logo_svg": "./assets/logos/svg/el_mixxo.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=MIXXO",
+    "logo_svg": "./assets/logos/svg/el_mixxo.svg",
+    "brand_type": "own",
+    "price_detail": "SPA 주력 제품군 2~5만원대 형성"
   },
   {
     "id": "el_roem",
@@ -3445,8 +3715,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㄹㅇ",
     "search_keywords": "로엠roemㄹㅇ이랜드womenromantic 로엠 roem ㄹㅇ 이랜드 women romantic",
-    "shop_url": "https://www.elandmall.co.kr/search?q=ROEM",
-    "logo_svg": "./assets/logos/svg/el_roem.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=ROEM",
+    "logo_svg": "./assets/logos/svg/el_roem.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 2~5만원대 형성"
   },
   {
     "id": "el_enc",
@@ -3468,8 +3740,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅇㅇㅆ",
     "search_keywords": "이엔씨encㅇㅇㅆ이랜드womencareer 이엔씨 enc ㅇㅇㅆ 이랜드 women career",
-    "shop_url": "https://www.elandmall.co.kr/search?q=EnC",
-    "logo_svg": "./assets/logos/svg/el_enc.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=EnC",
+    "logo_svg": "./assets/logos/svg/el_enc.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "el_clovis",
@@ -3491,8 +3765,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅋㄹㅂㅅ",
     "search_keywords": "클라비스clovisㅋㄹㅂㅅ이랜드womenelegantcasual 클라비스 clovis ㅋㄹㅂㅅ 이랜드 women elegant casual",
-    "shop_url": "https://www.elandmall.co.kr/search?q=CLOVIS",
-    "logo_svg": "./assets/logos/svg/el_clovis.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=CLOVIS",
+    "logo_svg": "./assets/logos/svg/el_clovis.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 5~12만원대 형성"
   },
   {
     "id": "el_eblin",
@@ -3516,8 +3792,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅇㅂㄹ",
     "search_keywords": "에블린eblinㅇㅂㄹ이랜드lingerieloungewear 에블린 eblin ㅇㅂㄹ 이랜드 lingerie loungewear",
-    "shop_url": "https://www.elandmall.co.kr/search?q=EBLIN",
-    "logo_svg": "./assets/logos/svg/el_eblin.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=EBLIN",
+    "logo_svg": "./assets/logos/svg/el_eblin.svg",
+    "brand_type": "own",
+    "price_detail": "잡화 주력 제품군 2~5만원대 형성"
   },
   {
     "id": "el_folder/shupen",
@@ -3540,8 +3818,10 @@ const BRANDS = [
     "notes": "",
     "chosung": "ㅍㄷ/ㅅㅍ",
     "search_keywords": "폴더/슈펜folder/shupenㅍㄷ/ㅅㅍ이랜드footwearbudgetshoes 폴더/슈펜 folder/shupen ㅍㄷ/ㅅㅍ 이랜드 footwear budget shoes",
-    "shop_url": "https://www.elandmall.co.kr/search?q=FOLDER/SHUPEN",
-    "logo_svg": "./assets/logos/svg/el_folder_shupen.svg"
+    "shop_url": "https://elandmall.com/search/search.action?searchTerm=FOLDER%2FSHUPEN",
+    "logo_svg": "./assets/logos/svg/el_folder_shupen.svg",
+    "brand_type": "own",
+    "price_detail": "잡화 주력 제품군 2~8만원대 형성"
   },
   {
     "id": "sj_wellmade",
@@ -3564,7 +3844,9 @@ const BRANDS = [
     "chosung": "ㅇㅁㅇㄷ",
     "search_keywords": "웰메이드wellmadeㅇㅁㅇㄷ세정lifestyleretailstore 웰메이드 wellmade ㅇㅁㅇㄷ 세정 lifestyle retail store",
     "shop_url": "https://sejungmall.com/search?keyword=%EC%9B%B0%EB%A9%94%EC%9D%B4%EB%93%9C",
-    "logo_svg": "./assets/logos/svg/sj_wellmade.svg"
+    "logo_svg": "./assets/logos/svg/sj_wellmade.svg",
+    "brand_type": "own",
+    "price_detail": "캐주얼 주력 제품군 5~20만원대 형성"
   },
   {
     "id": "sj_indian",
@@ -3583,14 +3865,16 @@ const BRANDS = [
       "wool",
       "polyester blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/sj_indian.png",
     "logo_fallback": "initial",
     "notes": "단일 브랜드 국내 최대 판매량",
     "chosung": "ㅇㄷㅇ",
     "search_keywords": "인디안indianㅇㄷㅇ세정classicsuitcasualleaders 인디안 indian ㅇㄷㅇ 세정 classic suit casual leaders",
     "shop_url": "https://sejungmall.com/search?keyword=%EC%9D%B8%EB%94%94%EC%95%88",
-    "logo_svg": "./assets/logos/svg/sj_indian.svg"
+    "logo_svg": "./assets/logos/svg/sj_indian.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "sj_brunobaffi",
@@ -3609,14 +3893,16 @@ const BRANDS = [
       "cashmere blend",
       "silk lining"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/sj_brunobaffi.png",
     "logo_fallback": "initial",
     "notes": "이탈리안 정통 클래식 슈트, 2013 런칭",
     "chosung": "ㅂㄹㄴㅂㅍ",
     "search_keywords": "브루노바피brunobaffiㅂㄹㄴㅂㅍ세정italianclassicsuitcasual 브루노바피 bruno baffi ㅂㄹㄴㅂㅍ 세정 italian classic suit casual",
     "shop_url": "https://sejungmall.com/search?keyword=%EB%B8%8C%EB%A3%A8%EB%85%B8%EB%B0%94%ED%94%BC",
-    "logo_svg": "./assets/logos/svg/sj_brunobaffi.svg"
+    "logo_svg": "./assets/logos/svg/sj_brunobaffi.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 30~100만원대 형성"
   },
   {
     "id": "sj_thereable",
@@ -3632,14 +3918,16 @@ const BRANDS = [
     "risk_materials": [
       "cotton blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/sj_thereable.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㄹㅇㅂ",
     "search_keywords": "더레이블thereableㄷㄹㅇㅂ세정menmoderncasual 더레이블 the reable ㄷㄹㅇㅂ 세정 men modern casual",
     "shop_url": "https://sejungmall.com/search?keyword=%EB%8D%94%EB%A0%88%EC%9D%B4%EB%B8%94",
-    "logo_svg": "./assets/logos/svg/sj_thereable.svg"
+    "logo_svg": "./assets/logos/svg/sj_thereable.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 10~30만원대 형성"
   },
   {
     "id": "sj_tremolo",
@@ -3662,7 +3950,9 @@ const BRANDS = [
     "chosung": "ㅌㄹㅁㄹ",
     "search_keywords": "트레몰로tremoloㅌㄹㅁㄹ세정menbusinesscasual 트레몰로 tremolo ㅌㄹㅁㄹ 세정 men business casual",
     "shop_url": "https://sejungmall.com/search?keyword=%ED%8A%B8%EB%A0%88%EB%AA%B0%EB%A1%9C",
-    "logo_svg": "./assets/logos/svg/sj_tremolo.svg"
+    "logo_svg": "./assets/logos/svg/sj_tremolo.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 8~25만원대 형성"
   },
   {
     "id": "sj_wmc",
@@ -3686,7 +3976,9 @@ const BRANDS = [
     "chosung": "ㄷㅂㅇㅇㅆ",
     "search_keywords": "더블유엠씨wmcㄷㅂㅇㅇㅆ세정mencasual 더블유엠씨 wmc ㄷㅂㅇㅇㅆ 세정 men casual",
     "shop_url": "https://sejungmall.com/search?keyword=%EB%8D%94%EB%B8%94%EC%9C%A0%EC%97%A0%EC%94%A8",
-    "logo_svg": "./assets/logos/svg/sj_wmc.svg"
+    "logo_svg": "./assets/logos/svg/sj_wmc.svg",
+    "brand_type": "own",
+    "price_detail": "남성복 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "sj_olivialauren",
@@ -3703,14 +3995,16 @@ const BRANDS = [
       "wool blend",
       "silk blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/sj_olivialauren.png",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㄹㅂㅇㄹㄹ",
     "search_keywords": "올리비아로렌olivialaurenㅇㄹㅂㅇㄹㄹ세정womenelegant 올리비아로렌 olivia lauren ㅇㄹㅂㅇㄹㄹ 세정 women elegant",
     "shop_url": "https://sejungmall.com/search?keyword=%EC%98%AC%EB%A6%AC%EB%B9%84%EC%95%84%EB%A1%9C%EB%A0%8C",
-    "logo_svg": "./assets/logos/svg/sj_olivialauren.svg"
+    "logo_svg": "./assets/logos/svg/sj_olivialauren.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~35만원대 형성"
   },
   {
     "id": "sj_anthem",
@@ -3733,7 +4027,9 @@ const BRANDS = [
     "chosung": "ㅇㅅ",
     "search_keywords": "앤섬anthemㅇㅅ세정womencasual 앤섬 anthem ㅇㅅ 세정 women casual",
     "shop_url": "https://sejungmall.com/search?keyword=%EC%95%A4%EC%84%AC",
-    "logo_svg": "./assets/logos/svg/sj_anthem.svg"
+    "logo_svg": "./assets/logos/svg/sj_anthem.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 5~15만원대 형성"
   },
   {
     "id": "sj_didierdubot",
@@ -3752,14 +4048,16 @@ const BRANDS = [
       "silver",
       "gold plating"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/sj_didierdubot.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㄷㅇㄷㅂ",
     "search_keywords": "디디에두보didierdubotㄷㄷㅇㄷㅂ세정jewelrywatchessilver 디디에두보 didier dubot ㄷㄷㅇㄷㅂ 세정 jewelry watches silver",
     "shop_url": "https://sejungmall.com/search?keyword=%EB%94%94%EB%94%94%EC%97%90%EB%91%90%EB%B3%B4",
-    "logo_svg": "./assets/logos/svg/sj_didierdubot.svg"
+    "logo_svg": "./assets/logos/svg/sj_didierdubot.svg",
+    "brand_type": "own",
+    "price_detail": "주얼리 주력 제품군 5~30만원대 형성"
   },
   {
     "id": "dh_mojosphine",
@@ -3778,14 +4076,16 @@ const BRANDS = [
       "wool",
       "leather trim"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/svg/dh_mojosphine.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅁㅈㅇㅅㅍ",
     "search_keywords": "모조에스핀mojo.s.phineㅁㅈㅇㅅㅍ대현womenpremiumtheluxedition 모조에스핀 mojo.s.phine ㅁㅈㅇㅅㅍ 대현 women premium the lux edition",
     "shop_url": "https://www.daehyuninside.com/search?keyword=MOJO.S.PHINE",
-    "logo_svg": "./assets/logos/svg/dh_mojosphine.svg"
+    "logo_svg": "./assets/logos/svg/dh_mojosphine.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~80만원대 형성"
   },
   {
     "id": "dh_dewl",
@@ -3801,14 +4101,16 @@ const BRANDS = [
     "risk_materials": [
       "wool blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/dh_dewl.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㄷㅇ",
     "search_keywords": "듀엘dewlㄷㅇ대현womenmodern 듀엘 dewl ㄷㅇ 대현 women modern",
     "shop_url": "https://www.daehyuninside.com/search?keyword=DEWL",
-    "logo_svg": "./assets/logos/svg/dh_dewl.svg"
+    "logo_svg": "./assets/logos/svg/dh_dewl.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "dh_zooc",
@@ -3825,14 +4127,16 @@ const BRANDS = [
       "silk",
       "lace"
     ],
-    "wash_label": "프리미엄 세탁",
+    "wash_label": "✅ 프리미엄 세탁 (심지 및 형태 유지 주의)",
     "logo_url": "./assets/logos/dh_zooc.png",
     "logo_fallback": "initial",
     "notes": "1996 런칭",
     "chosung": "ㅈㅋ",
     "search_keywords": "주크zoocㅈㅋ대현womendesigner 주크 zooc ㅈㅋ 대현 women designer",
     "shop_url": "https://www.daehyuninside.com/search?keyword=ZOOC",
-    "logo_svg": "./assets/logos/svg/dh_zooc.svg"
+    "logo_svg": "./assets/logos/svg/dh_zooc.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 20~70만원대 형성"
   },
   {
     "id": "dh_cccollect",
@@ -3848,14 +4152,16 @@ const BRANDS = [
     "risk_materials": [
       "polyester blend"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/dh_cccollect.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅆㅆㅋㄹㅌ",
     "search_keywords": "씨씨콜렉트cccollectㅆㅆㅋㄹㅌ대현womencontemporary 씨씨콜렉트 cc collect ㅆㅆㅋㄹㅌ 대현 women contemporary",
     "shop_url": "https://www.daehyuninside.com/search?keyword=CC%20COLLECT",
-    "logo_svg": "./assets/logos/svg/dh_cccollect.svg"
+    "logo_svg": "./assets/logos/svg/dh_cccollect.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 10~35만원대 형성"
   },
   {
     "id": "dh_archive2253",
@@ -3871,14 +4177,16 @@ const BRANDS = [
     "risk_materials": [
       "varies"
     ],
-    "wash_label": "정밀 세탁",
+    "wash_label": "✅ 정밀 세탁 (중성세제 사용 권장)",
     "logo_url": "./assets/logos/svg/dh_archive2253.svg",
     "logo_fallback": "initial",
     "notes": "",
     "chosung": "ㅇㅋㅇㅂ2253",
     "search_keywords": "아카이브2253archive2253ㅇㅋㅇㅂ2253대현multi-brand:barrow,woc,chloestora,blast-off 아카이브2253 archive 2253 ㅇㅋㅇㅂ2253 대현 multi-brand: barrow, woc, chloe stora, blast-off",
     "shop_url": "https://www.daehyuninside.com/search?keyword=ARCHIVE%202253",
-    "logo_svg": "./assets/logos/svg/dh_archive2253.svg"
+    "logo_svg": "./assets/logos/svg/dh_archive2253.svg",
+    "brand_type": "own",
+    "price_detail": "편집숍 주력 제품군 15~50만원대 형성"
   },
   {
     "id": "dh_decave",
@@ -3901,6 +4209,8 @@ const BRANDS = [
     "chosung": "ㄷㅋㅂ",
     "search_keywords": "데카브decaveㄷㅋㅂ대현womencasual 데카브 decave ㄷㅋㅂ 대현 women casual",
     "shop_url": "https://www.daehyuninside.com/search?keyword=DECAVE",
-    "logo_svg": "./assets/logos/svg/dh_decave.svg"
+    "logo_svg": "./assets/logos/svg/dh_decave.svg",
+    "brand_type": "own",
+    "price_detail": "여성복 주력 제품군 5~15만원대 형성"
   }
 ];

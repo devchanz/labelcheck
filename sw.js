@@ -1,11 +1,11 @@
-const CACHE_NAME = 'labelcheck-v2.1';
+const CACHE_NAME = 'labelcheck-v2.6.7';
 const urlsToCache = [
-  '/',
-  '/index.html',
-  '/css/style.css',
-  '/js/data.js',
-  '/js/search.js',
-  '/js/app.js'
+  './',
+  './index.html',
+  './css/style.css',
+  './js/data.js',
+  './js/search.js',
+  './js/app.js'
 ];
 
 self.addEventListener('install', event => {
@@ -17,14 +17,26 @@ self.addEventListener('install', event => {
   );
 });
 
+self.addEventListener('activate', event => {
+  event.waitUntil(
+    caches.keys().then(cacheNames => {
+      return Promise.all(
+        cacheNames.map(cacheName => {
+          if (cacheName !== CACHE_NAME) {
+            return caches.delete(cacheName);
+          }
+        })
+      );
+    })
+  );
+});
+
 self.addEventListener('fetch', event => {
-  // Only intercept GET requests
   if (event.request.method !== 'GET') return;
   
   event.respondWith(
     caches.match(event.request)
       .then(response => {
-        // Cache hit - return response
         if (response) {
           return response;
         }
@@ -32,3 +44,4 @@ self.addEventListener('fetch', event => {
       })
   );
 });
+

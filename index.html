@@ -51,6 +51,7 @@
             <div id="search-history" class="search-history-row" style="display: none;"></div>
 
             <div class="grade-filter-scroll">
+                <button class="filter-chip fav-chip" id="chip-fav">⭐ 즐겨찾기</button>
                 <button class="grade-chip" data-grade="S">S</button>
                 <button class="grade-chip" data-grade="A">A</button>
                 <button class="grade-chip" data-grade="B">B</button>
@@ -60,6 +61,17 @@
             
             <div class="grade-legend">
                 S 초고가 특수세탁 | A 고가 프리미엄 | B 중고가 정밀 | C 중가 표준 | D 일반
+            </div>
+
+            <div id="default-screen" style="display: none;">
+                <div class="default-section">
+                    <div class="default-title">🕒 최근 조회</div>
+                    <div id="recent-views-list" class="horizontal-scroll-list"></div>
+                </div>
+                <div class="default-section">
+                    <div class="default-title">🏆 S등급 브랜드</div>
+                    <div id="s-grade-list" class="horizontal-scroll-list"></div>
+                </div>
             </div>
 
             <div class="count-header">
