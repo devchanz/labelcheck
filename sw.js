@@ -1,11 +1,12 @@
-const CACHE_NAME = 'labelcheck-v2.6.7';
+const CACHE_NAME = 'labelcheck-v2.6.1';
 const urlsToCache = [
   './',
   './index.html',
   './css/style.css',
+  './js/app.js',
   './js/data.js',
   './js/search.js',
-  './js/app.js'
+  './manifest.json'
 ];
 
 self.addEventListener('install', event => {
@@ -15,33 +16,39 @@ self.addEventListener('install', event => {
         return cache.addAll(urlsToCache);
       })
   );
+  self.skipWaiting();
 });
 
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(cacheNames => {
       return Promise.all(
-        cacheNames.map(cacheName => {
-          if (cacheName !== CACHE_NAME) {
-            return caches.delete(cacheName);
-          }
-        })
+        cacheNames.filter(cacheName => cacheName !== CACHE_NAME)
+          .map(cacheName => caches.delete(cacheName))
       );
     })
   );
+  self.clients.claim();
 });
 
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
-  
+
   event.respondWith(
-    caches.match(event.request)
+    fetch(event.request)
       .then(response => {
-        if (response) {
-          return response;
+        // If success, clone and cache
+        if (response && response.status === 200) {
+          const responseClone = response.clone();
+          caches.open(CACHE_NAME).then(cache => {
+            cache.put(event.request, responseClone);
+          });
         }
-        return fetch(event.request);
+        return response;
+      })
+      .catch(() => {
+        // If network fails, return cached version
+        return caches.match(event.request);
       })
   );
 });
-
