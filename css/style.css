@@ -379,11 +379,39 @@ main { max-width: 1200px; margin: 0 auto; }
     word-break: break-all; overflow: hidden; max-height: 32px; color: var(--text);
 }
 
-.overall-pyramid .tier-row[data-t="S"] .tier-items { max-width: 30%; }
-.overall-pyramid .tier-row[data-t="A"] .tier-items { max-width: 50%; }
-.overall-pyramid .tier-row[data-t="B"] .tier-items { max-width: 70%; }
-.overall-pyramid .tier-row[data-t="C"] .tier-items { max-width: 85%; }
+/* Pyramid shape logic (Desktop default) */
+.overall-pyramid .tier-row[data-t="S"] .tier-items { max-width: 40%; }
+.overall-pyramid .tier-row[data-t="A"] .tier-items { max-width: 60%; }
+.overall-pyramid .tier-row[data-t="B"] .tier-items { max-width: 80%; }
+.overall-pyramid .tier-row[data-t="C"] .tier-items { max-width: 90%; }
 .overall-pyramid .tier-row[data-t="D"] .tier-items { max-width: 100%; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .tier-row { margin-bottom: 20px; }
+    .tier-header-bar { padding: 6px 12px; margin-bottom: 12px; height: 40px; align-items: center; border-radius: 4px; }
+    .tier-header-bar span:first-child { font-size: 20px; }
+    .tier-brand-tile { width: 64px; }
+    .tier-brand-tile .img-wrap { width: 48px; height: 48px; border-radius: 6px; }
+    .tier-brand-tile span { font-size: 11px; }
+    
+    .overall-pyramid .tier-row .tier-items { max-width: 100% !important; }
+}
+
+@media (max-width: 480px) {
+    #tier-chart-content { touch-action: pinch-zoom; }
+    #view-tierchart .tier-items { 
+        display: grid !important; 
+        grid-template-columns: repeat(3, 1fr) !important; 
+        gap: 16px 8px !important; 
+    }
+    #view-tierchart .tier-brand-tile { width: 100% !important; }
+    #view-tierchart .tier-brand-tile .img-wrap { width: 44px; height: 44px; margin: 0 auto 6px; }
+    #view-tierchart .tier-brand-tile span { font-size: 11px; font-weight: 700; line-height: 1.1; }
+    
+    #view-tierchart .tier-header-bar { border-radius: 0; margin-left: -16px; margin-right: -16px; width: calc(100% + 32px); height: 44px; }
+    #view-tierchart .tier-header-bar span:first-child { font-size: 18px; }
+}
 
 @media print {
     body, html { background: #fff !important; color: #000 !important; }
@@ -430,12 +458,12 @@ main { max-width: 1200px; margin: 0 auto; }
 .bottom-nav {
     position: fixed; bottom: 0; left: 0; right: 0; height: 60px;
     background: var(--surface); border-top: 1px solid var(--border);
-    display: flex; z-index: 1000; padding-bottom: env(safe-area-inset-bottom);
+    display: flex; z-index: 3000; padding-bottom: env(safe-area-inset-bottom);
 }
 .nav-btn {
     flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
     color: var(--text-sec); border: none; background: transparent; cursor: pointer;
-    min-width: 48px; min-height: 48px; gap: 4px;
+    min-width: 48px; min-height: 48px; gap: 4px; pointer-events: auto;
 }
 .nav-btn span { font-size: 11px; font-weight: 700; width: 100%; text-align: center; }
 .nav-btn.active { color: var(--accent); }

@@ -436,7 +436,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             html += `
             <div class="tier-row" data-t="${g}">
-                <div class="tier-header-bar" style="background:${bgColor}"><span>${g}</span><span>${tierBrands.length} Brands</span></div>
+                <div class="tier-header-bar" style="background:${bgColor}"><span>${g}</span><span>${g} — ${tierBrands.length}개</span></div>
                 <div class="tier-items">
                     ${tierBrands.map(b => `<div class="tier-brand-tile" data-brand-id="${b.id}" onmouseover="showTooltip(event)" onmouseout="hideTooltip()" onclick="showTooltip(event)"><div class="img-wrap"><img src="${b.logo_url}" onerror="this.src='${b.logo_svg}'"></div><span>${b.name_en}</span></div>`).join('')}
                 </div>
@@ -447,14 +447,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function renderTierChart() {
         if (elements.tierChartContent.children.length === 0) {
-            let overallHTML = `<div class="overall-pyramid" style="margin-bottom:32px;">${buildPyramidHTML(BRANDS)}</div>`;
+            let overallHTML = `
+            <div style="margin-bottom:32px;">
+                <h3 style="margin-bottom:12px; font-size:16px; font-weight:700; color:var(--text);border-bottom:2px solid var(--border);padding-bottom:8px;">전체 브랜드 티어표</h3>
+                <div class="overall-pyramid">${buildPyramidHTML(BRANDS)}</div>
+            </div>`;
+            
             COMPANIES.forEach(comp => {
                 let list = BRANDS.filter(b => b.parent_company === comp);
                 if (list.length) {
                     overallHTML += `
-                    <div style="margin-top:24px;">
-                        <h3 style="margin-bottom:12px; font-size:16px; font-weight:700; color:var(--text);border-bottom:2px solid var(--border);padding-bottom:8px;">${comp}</h3>
-                        ${buildPyramidHTML(list)}
+                    <div class="grade-section" style="margin-bottom:16px;">
+                        <div class="section-header" onclick="toggleSection(this)">
+                            <div><span style="font-weight:700;">${comp}</span><span style="font-size:12px;color:var(--text-sec);margin-left:8px;">(${list.length})</span></div>
+                            <span class="chevron">▼</span>
+                        </div>
+                        <div class="section-content" style="display:none; padding-top:16px;">
+                            ${buildPyramidHTML(list)}
+                        </div>
                     </div>`;
                 }
             });
